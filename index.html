@@ -1,0 +1,2735 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let me bouw — Vakmanschap sinds 2015</title>
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lokaal ingebouwde CSS -->
+    <style>
+/*! tailwindcss v4.1.10 | MIT License | https://tailwindcss.com */
+@layer properties;
+:root, :host {
+  --font-sans: Inter,system-ui,sans-serif;
+  --font-serif: 'Playfair Display',Georgia,serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+  --color-red-600: oklch(57.7% 0.245 27.325);
+  --color-emerald-400: oklch(76.5% 0.177 163.223);
+  --color-white: #fff;
+  --spacing: 0.25rem;
+  --container-sm: 24rem;
+  --container-md: 28rem;
+  --container-xl: 36rem;
+  --container-2xl: 42rem;
+  --container-3xl: 48rem;
+  --container-4xl: 56rem;
+  --container-7xl: 80rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: calc(1 / 0.75);
+  --text-sm: 0.875rem;
+  --text-sm--line-height: calc(1.25 / 0.875);
+  --text-base: 1rem;
+  --text-base--line-height: calc(1.5 / 1);
+  --text-lg: 1.125rem;
+  --text-lg--line-height: calc(1.75 / 1.125);
+  --text-xl: 1.25rem;
+  --text-xl--line-height: calc(1.75 / 1.25);
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: calc(2 / 1.5);
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: calc(2.25 / 1.875);
+  --text-4xl: 2.25rem;
+  --text-4xl--line-height: calc(2.5 / 2.25);
+  --text-5xl: 3rem;
+  --text-5xl--line-height: 1;
+  --text-6xl: 3.75rem;
+  --text-6xl--line-height: 1;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --tracking-tight: -0.025em;
+  --leading-tight: 1.25;
+  --leading-relaxed: 1.625;
+  --radius-sm: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --blur-2xl: 40px;
+  --blur-3xl: 64px;
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  --default-font-family: var(--font-sans);
+  --default-mono-font-family: var(--font-mono);
+  --color-espresso: #1E1200;
+  --color-espresso-light: #2B1B04;
+  --color-gold: #E09A2B;
+  --color-gold-hover: #C8841E;
+  --color-champagne: #D4AF6A;
+  --color-cream: #F5F3EE;
+  --color-surface: #FAF8F4;
+}
+*, ::after, ::before, ::backdrop, ::file-selector-button {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0 solid;
+}
+html, :host {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+  font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+  font-feature-settings: var(--default-font-feature-settings, normal);
+  font-variation-settings: var(--default-font-variation-settings, normal);
+  -webkit-tap-highlight-color: transparent;
+}
+hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+  text-decoration: underline dotted;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+a {
+  color: inherit;
+  -webkit-text-decoration: inherit;
+  text-decoration: inherit;
+}
+b, strong {
+  font-weight: bolder;
+}
+code, kbd, samp, pre {
+  font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+  font-feature-settings: var(--default-mono-font-feature-settings, normal);
+  font-variation-settings: var(--default-mono-font-variation-settings, normal);
+  font-size: 1em;
+}
+small {
+  font-size: 80%;
+}
+sub, sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+sub {
+  bottom: -0.25em;
+}
+sup {
+  top: -0.5em;
+}
+table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+:-moz-focusring {
+  outline: auto;
+}
+progress {
+  vertical-align: baseline;
+}
+summary {
+  display: list-item;
+}
+ol, ul, menu {
+  list-style: none;
+}
+img, svg, video, canvas, audio, iframe, embed, object {
+  display: block;
+  vertical-align: middle;
+}
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+button, input, select, optgroup, textarea, ::file-selector-button {
+  font: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  border-radius: 0;
+  background-color: transparent;
+  opacity: 1;
+}
+:where(select:is([multiple], [size])) optgroup {
+  font-weight: bolder;
+}
+:where(select:is([multiple], [size])) optgroup option {
+  padding-inline-start: 20px;
+}
+::file-selector-button {
+  margin-inline-end: 4px;
+}
+::placeholder {
+  opacity: 1;
+}
+@supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+  ::placeholder {
+    color: currentcolor;
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, currentcolor 50%, transparent);
+    }
+  }
+}
+textarea {
+  resize: vertical;
+}
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+::-webkit-date-and-time-value {
+  min-height: 1lh;
+  text-align: inherit;
+}
+::-webkit-datetime-edit {
+  display: inline-flex;
+}
+::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+  padding-block: 0;
+}
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+  appearance: button;
+}
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+  height: auto;
+}
+[hidden]:where(:not([hidden='until-found'])) {
+  display: none !important;
+}
+.pointer-events-none {
+  pointer-events: none;
+}
+.absolute {
+  position: absolute;
+}
+.fixed {
+  position: fixed;
+}
+.relative {
+  position: relative;
+}
+.sticky {
+  position: sticky;
+}
+.inset-0 {
+  inset: calc(var(--spacing) * 0);
+}
+.inset-x-0 {
+  inset-inline: calc(var(--spacing) * 0);
+}
+.-top-24 {
+  top: calc(var(--spacing) * -24);
+}
+.top-0 {
+  top: calc(var(--spacing) * 0);
+}
+.top-1\.5 {
+  top: calc(var(--spacing) * 1.5);
+}
+.top-1\/2 {
+  top: calc(1/2 * 100%);
+}
+.-right-12 {
+  right: calc(var(--spacing) * -12);
+}
+.-right-24 {
+  right: calc(var(--spacing) * -24);
+}
+.right-1\.5 {
+  right: calc(var(--spacing) * 1.5);
+}
+.right-3 {
+  right: calc(var(--spacing) * 3);
+}
+.right-5 {
+  right: calc(var(--spacing) * 5);
+}
+.right-6 {
+  right: calc(var(--spacing) * 6);
+}
+.-bottom-12 {
+  bottom: calc(var(--spacing) * -12);
+}
+.bottom-0 {
+  bottom: calc(var(--spacing) * 0);
+}
+.bottom-5 {
+  bottom: calc(var(--spacing) * 5);
+}
+.bottom-6 {
+  bottom: calc(var(--spacing) * 6);
+}
+.left-3 {
+  left: calc(var(--spacing) * 3);
+}
+.z-10 {
+  z-index: 10;
+}
+.z-50 {
+  z-index: 50;
+}
+.mx-auto {
+  margin-inline: auto;
+}
+.my-6 {
+  margin-block: calc(var(--spacing) * 6);
+}
+.mt-0\.5 {
+  margin-top: calc(var(--spacing) * 0.5);
+}
+.mt-1 {
+  margin-top: calc(var(--spacing) * 1);
+}
+.mt-1\.5 {
+  margin-top: calc(var(--spacing) * 1.5);
+}
+.mt-2 {
+  margin-top: calc(var(--spacing) * 2);
+}
+.mt-3 {
+  margin-top: calc(var(--spacing) * 3);
+}
+.mt-4 {
+  margin-top: calc(var(--spacing) * 4);
+}
+.mt-5 {
+  margin-top: calc(var(--spacing) * 5);
+}
+.mt-6 {
+  margin-top: calc(var(--spacing) * 6);
+}
+.mt-10 {
+  margin-top: calc(var(--spacing) * 10);
+}
+.mb-2 {
+  margin-bottom: calc(var(--spacing) * 2);
+}
+.mb-3 {
+  margin-bottom: calc(var(--spacing) * 3);
+}
+.mb-4 {
+  margin-bottom: calc(var(--spacing) * 4);
+}
+.mb-5 {
+  margin-bottom: calc(var(--spacing) * 5);
+}
+.mb-6 {
+  margin-bottom: calc(var(--spacing) * 6);
+}
+.mb-8 {
+  margin-bottom: calc(var(--spacing) * 8);
+}
+.mb-12 {
+  margin-bottom: calc(var(--spacing) * 12);
+}
+.mb-14 {
+  margin-bottom: calc(var(--spacing) * 14);
+}
+.ml-2 {
+  margin-left: calc(var(--spacing) * 2);
+}
+.block {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.grid {
+  display: grid;
+}
+.hidden {
+  display: none;
+}
+.inline-block {
+  display: inline-block;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.aspect-\[4\/5\] {
+  aspect-ratio: 4/5;
+}
+.aspect-square {
+  aspect-ratio: 1 / 1;
+}
+.h-0\.5 {
+  height: calc(var(--spacing) * 0.5);
+}
+.h-1\.5 {
+  height: calc(var(--spacing) * 1.5);
+}
+.h-2 {
+  height: calc(var(--spacing) * 2);
+}
+.h-2\.5 {
+  height: calc(var(--spacing) * 2.5);
+}
+.h-4 {
+  height: calc(var(--spacing) * 4);
+}
+.h-5 {
+  height: calc(var(--spacing) * 5);
+}
+.h-6 {
+  height: calc(var(--spacing) * 6);
+}
+.h-7 {
+  height: calc(var(--spacing) * 7);
+}
+.h-8 {
+  height: calc(var(--spacing) * 8);
+}
+.h-10 {
+  height: calc(var(--spacing) * 10);
+}
+.h-11 {
+  height: calc(var(--spacing) * 11);
+}
+.h-12 {
+  height: calc(var(--spacing) * 12);
+}
+.h-16 {
+  height: calc(var(--spacing) * 16);
+}
+.h-20 {
+  height: calc(var(--spacing) * 20);
+}
+.h-48 {
+  height: calc(var(--spacing) * 48);
+}
+.h-96 {
+  height: calc(var(--spacing) * 96);
+}
+.h-full {
+  height: 100%;
+}
+.h-px {
+  height: 1px;
+}
+.max-h-\[75vh\] {
+  max-height: 75vh;
+}
+.min-h-0 {
+  min-height: calc(var(--spacing) * 0);
+}
+.w-1\.5 {
+  width: calc(var(--spacing) * 1.5);
+}
+.w-2 {
+  width: calc(var(--spacing) * 2);
+}
+.w-2\.5 {
+  width: calc(var(--spacing) * 2.5);
+}
+.w-4 {
+  width: calc(var(--spacing) * 4);
+}
+.w-5 {
+  width: calc(var(--spacing) * 5);
+}
+.w-6 {
+  width: calc(var(--spacing) * 6);
+}
+.w-7 {
+  width: calc(var(--spacing) * 7);
+}
+.w-8 {
+  width: calc(var(--spacing) * 8);
+}
+.w-10 {
+  width: calc(var(--spacing) * 10);
+}
+.w-11 {
+  width: calc(var(--spacing) * 11);
+}
+.w-12 {
+  width: calc(var(--spacing) * 12);
+}
+.w-16 {
+  width: calc(var(--spacing) * 16);
+}
+.w-48 {
+  width: calc(var(--spacing) * 48);
+}
+.w-96 {
+  width: calc(var(--spacing) * 96);
+}
+.w-\[calc\(100vw-2\.5rem\)\] {
+  width: calc(100vw - 2.5rem);
+}
+.w-full {
+  width: 100%;
+}
+.max-w-2xl {
+  max-width: var(--container-2xl);
+}
+.max-w-3xl {
+  max-width: var(--container-3xl);
+}
+.max-w-4xl {
+  max-width: var(--container-4xl);
+}
+.max-w-7xl {
+  max-width: var(--container-7xl);
+}
+.max-w-\[82\%\] {
+  max-width: 82%;
+}
+.max-w-sm {
+  max-width: var(--container-sm);
+}
+.max-w-xl {
+  max-width: var(--container-xl);
+}
+.min-w-0 {
+  min-width: calc(var(--spacing) * 0);
+}
+.flex-1 {
+  flex: 1;
+}
+.shrink-0 {
+  flex-shrink: 0;
+}
+.-translate-y-1\/2 {
+  --tw-translate-y: calc(calc(1/2 * 100%) * -1);
+  translate: var(--tw-translate-x) var(--tw-translate-y);
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.items-center {
+  align-items: center;
+}
+.items-end {
+  align-items: flex-end;
+}
+.items-start {
+  align-items: flex-start;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.gap-1\.5 {
+  gap: calc(var(--spacing) * 1.5);
+}
+.gap-2 {
+  gap: calc(var(--spacing) * 2);
+}
+.gap-2\.5 {
+  gap: calc(var(--spacing) * 2.5);
+}
+.gap-3 {
+  gap: calc(var(--spacing) * 3);
+}
+.gap-3\.5 {
+  gap: calc(var(--spacing) * 3.5);
+}
+.gap-4 {
+  gap: calc(var(--spacing) * 4);
+}
+.gap-6 {
+  gap: calc(var(--spacing) * 6);
+}
+.gap-7 {
+  gap: calc(var(--spacing) * 7);
+}
+.gap-12 {
+  gap: calc(var(--spacing) * 12);
+}
+.space-y-2 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-2\.5 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 2.5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 2.5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-3 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.overflow-y-auto {
+  overflow-y: auto;
+}
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+.rounded-2xl {
+  border-radius: var(--radius-2xl);
+}
+.rounded-full {
+  border-radius: calc(infinity * 1px);
+}
+.rounded-lg {
+  border-radius: var(--radius-lg);
+}
+.rounded-xl {
+  border-radius: var(--radius-xl);
+}
+.rounded-br-sm {
+  border-bottom-right-radius: var(--radius-sm);
+}
+.rounded-bl-sm {
+  border-bottom-left-radius: var(--radius-sm);
+}
+.border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+}
+.border-2 {
+  border-style: var(--tw-border-style);
+  border-width: 2px;
+}
+.border-t {
+  border-top-style: var(--tw-border-style);
+  border-top-width: 1px;
+}
+.border-b {
+  border-bottom-style: var(--tw-border-style);
+  border-bottom-width: 1px;
+}
+.border-champagne\/40 {
+  border-color: color-mix(in srgb, #D4AF6A 40%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-champagne) 40%, transparent);
+  }
+}
+.border-champagne\/60 {
+  border-color: color-mix(in srgb, #D4AF6A 60%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-champagne) 60%, transparent);
+  }
+}
+.border-espresso\/10 {
+  border-color: color-mix(in srgb, #1E1200 10%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-espresso) 10%, transparent);
+  }
+}
+.border-espresso\/15 {
+  border-color: color-mix(in srgb, #1E1200 15%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-espresso) 15%, transparent);
+  }
+}
+.border-gold {
+  border-color: var(--color-gold);
+}
+.border-gold\/25 {
+  border-color: color-mix(in srgb, #E09A2B 25%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-gold) 25%, transparent);
+  }
+}
+.border-gold\/40 {
+  border-color: color-mix(in srgb, #E09A2B 40%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-gold) 40%, transparent);
+  }
+}
+.border-gold\/50 {
+  border-color: color-mix(in srgb, #E09A2B 50%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-gold) 50%, transparent);
+  }
+}
+.border-gold\/60 {
+  border-color: color-mix(in srgb, #E09A2B 60%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-gold) 60%, transparent);
+  }
+}
+.border-gold\/70 {
+  border-color: color-mix(in srgb, #E09A2B 70%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-gold) 70%, transparent);
+  }
+}
+.bg-emerald-400 {
+  background-color: var(--color-emerald-400);
+}
+.bg-espresso {
+  background-color: var(--color-espresso);
+}
+.bg-espresso-light {
+  background-color: var(--color-espresso-light);
+}
+.bg-espresso-light\/80 {
+  background-color: color-mix(in srgb, #2B1B04 80%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-espresso-light) 80%, transparent);
+  }
+}
+.bg-espresso\/75 {
+  background-color: color-mix(in srgb, #1E1200 75%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-espresso) 75%, transparent);
+  }
+}
+.bg-espresso\/80 {
+  background-color: color-mix(in srgb, #1E1200 80%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-espresso) 80%, transparent);
+  }
+}
+.bg-espresso\/85 {
+  background-color: color-mix(in srgb, #1E1200 85%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-espresso) 85%, transparent);
+  }
+}
+.bg-gold {
+  background-color: var(--color-gold);
+}
+.bg-gold\/10 {
+  background-color: color-mix(in srgb, #E09A2B 10%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-gold) 10%, transparent);
+  }
+}
+.bg-gold\/15 {
+  background-color: color-mix(in srgb, #E09A2B 15%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-gold) 15%, transparent);
+  }
+}
+.bg-gold\/20 {
+  background-color: color-mix(in srgb, #E09A2B 20%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-gold) 20%, transparent);
+  }
+}
+.bg-surface {
+  background-color: var(--color-surface);
+}
+.bg-white {
+  background-color: var(--color-white);
+}
+.bg-gradient-to-r {
+  --tw-gradient-position: to right in oklab;
+  background-image: linear-gradient(var(--tw-gradient-stops));
+}
+.from-transparent {
+  --tw-gradient-from: transparent;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.via-gold\/60 {
+  --tw-gradient-via: color-mix(in srgb, #E09A2B 60%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    --tw-gradient-via: color-mix(in oklab, var(--color-gold) 60%, transparent);
+  }
+  --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-via-stops);
+}
+.to-transparent {
+  --tw-gradient-to: transparent;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+}
+.object-contain {
+  object-fit: contain;
+}
+.object-cover {
+  object-fit: cover;
+}
+.p-1\.5 {
+  padding: calc(var(--spacing) * 1.5);
+}
+.p-2 {
+  padding: calc(var(--spacing) * 2);
+}
+.p-3 {
+  padding: calc(var(--spacing) * 3);
+}
+.p-4 {
+  padding: calc(var(--spacing) * 4);
+}
+.p-6 {
+  padding: calc(var(--spacing) * 6);
+}
+.p-7 {
+  padding: calc(var(--spacing) * 7);
+}
+.p-8 {
+  padding: calc(var(--spacing) * 8);
+}
+.px-2 {
+  padding-inline: calc(var(--spacing) * 2);
+}
+.px-2\.5 {
+  padding-inline: calc(var(--spacing) * 2.5);
+}
+.px-3 {
+  padding-inline: calc(var(--spacing) * 3);
+}
+.px-3\.5 {
+  padding-inline: calc(var(--spacing) * 3.5);
+}
+.px-4 {
+  padding-inline: calc(var(--spacing) * 4);
+}
+.px-5 {
+  padding-inline: calc(var(--spacing) * 5);
+}
+.px-7 {
+  padding-inline: calc(var(--spacing) * 7);
+}
+.py-0\.5 {
+  padding-block: calc(var(--spacing) * 0.5);
+}
+.py-1 {
+  padding-block: calc(var(--spacing) * 1);
+}
+.py-1\.5 {
+  padding-block: calc(var(--spacing) * 1.5);
+}
+.py-2\.5 {
+  padding-block: calc(var(--spacing) * 2.5);
+}
+.py-3 {
+  padding-block: calc(var(--spacing) * 3);
+}
+.py-3\.5 {
+  padding-block: calc(var(--spacing) * 3.5);
+}
+.py-4 {
+  padding-block: calc(var(--spacing) * 4);
+}
+.py-12 {
+  padding-block: calc(var(--spacing) * 12);
+}
+.py-20 {
+  padding-block: calc(var(--spacing) * 20);
+}
+.pt-4 {
+  padding-top: calc(var(--spacing) * 4);
+}
+.pr-4 {
+  padding-right: calc(var(--spacing) * 4);
+}
+.pb-4 {
+  padding-bottom: calc(var(--spacing) * 4);
+}
+.pl-1\.5 {
+  padding-left: calc(var(--spacing) * 1.5);
+}
+.text-center {
+  text-align: center;
+}
+.text-left {
+  text-align: left;
+}
+.font-serif {
+  font-family: var(--font-serif);
+}
+.text-2xl {
+  font-size: var(--text-2xl);
+  line-height: var(--tw-leading, var(--text-2xl--line-height));
+}
+.text-3xl {
+  font-size: var(--text-3xl);
+  line-height: var(--tw-leading, var(--text-3xl--line-height));
+}
+.text-4xl {
+  font-size: var(--text-4xl);
+  line-height: var(--tw-leading, var(--text-4xl--line-height));
+}
+.text-base {
+  font-size: var(--text-base);
+  line-height: var(--tw-leading, var(--text-base--line-height));
+}
+.text-lg {
+  font-size: var(--text-lg);
+  line-height: var(--tw-leading, var(--text-lg--line-height));
+}
+.text-sm {
+  font-size: var(--text-sm);
+  line-height: var(--tw-leading, var(--text-sm--line-height));
+}
+.text-xl {
+  font-size: var(--text-xl);
+  line-height: var(--tw-leading, var(--text-xl--line-height));
+}
+.text-xs {
+  font-size: var(--text-xs);
+  line-height: var(--tw-leading, var(--text-xs--line-height));
+}
+.text-\[10px\] {
+  font-size: 10px;
+}
+.text-\[11px\] {
+  font-size: 11px;
+}
+.leading-\[1\.12\] {
+  --tw-leading: 1.12;
+  line-height: 1.12;
+}
+.leading-none {
+  --tw-leading: 1;
+  line-height: 1;
+}
+.leading-relaxed {
+  --tw-leading: var(--leading-relaxed);
+  line-height: var(--leading-relaxed);
+}
+.leading-tight {
+  --tw-leading: var(--leading-tight);
+  line-height: var(--leading-tight);
+}
+.font-medium {
+  --tw-font-weight: var(--font-weight-medium);
+  font-weight: var(--font-weight-medium);
+}
+.font-normal {
+  --tw-font-weight: var(--font-weight-normal);
+  font-weight: var(--font-weight-normal);
+}
+.font-semibold {
+  --tw-font-weight: var(--font-weight-semibold);
+  font-weight: var(--font-weight-semibold);
+}
+.tracking-\[0\.2em\] {
+  --tw-tracking: 0.2em;
+  letter-spacing: 0.2em;
+}
+.tracking-\[0\.14em\] {
+  --tw-tracking: 0.14em;
+  letter-spacing: 0.14em;
+}
+.tracking-\[0\.16em\] {
+  --tw-tracking: 0.16em;
+  letter-spacing: 0.16em;
+}
+.tracking-\[0\.22em\] {
+  --tw-tracking: 0.22em;
+  letter-spacing: 0.22em;
+}
+.tracking-\[0\.26em\] {
+  --tw-tracking: 0.26em;
+  letter-spacing: 0.26em;
+}
+.tracking-tight {
+  --tw-tracking: var(--tracking-tight);
+  letter-spacing: var(--tracking-tight);
+}
+.break-words {
+  overflow-wrap: break-word;
+}
+.break-all {
+  word-break: break-all;
+}
+.text-champagne {
+  color: var(--color-champagne);
+}
+.text-champagne\/75 {
+  color: color-mix(in srgb, #D4AF6A 75%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-champagne) 75%, transparent);
+  }
+}
+.text-champagne\/90 {
+  color: color-mix(in srgb, #D4AF6A 90%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-champagne) 90%, transparent);
+  }
+}
+.text-cream {
+  color: var(--color-cream);
+}
+.text-cream\/70 {
+  color: color-mix(in srgb, #F5F3EE 70%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-cream) 70%, transparent);
+  }
+}
+.text-cream\/75 {
+  color: color-mix(in srgb, #F5F3EE 75%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-cream) 75%, transparent);
+  }
+}
+.text-cream\/80 {
+  color: color-mix(in srgb, #F5F3EE 80%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-cream) 80%, transparent);
+  }
+}
+.text-cream\/90 {
+  color: color-mix(in srgb, #F5F3EE 90%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-cream) 90%, transparent);
+  }
+}
+.text-espresso {
+  color: var(--color-espresso);
+}
+.text-espresso\/60 {
+  color: color-mix(in srgb, #1E1200 60%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-espresso) 60%, transparent);
+  }
+}
+.text-espresso\/70 {
+  color: color-mix(in srgb, #1E1200 70%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-espresso) 70%, transparent);
+  }
+}
+.text-espresso\/75 {
+  color: color-mix(in srgb, #1E1200 75%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-espresso) 75%, transparent);
+  }
+}
+.text-espresso\/80 {
+  color: color-mix(in srgb, #1E1200 80%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-espresso) 80%, transparent);
+  }
+}
+.text-gold {
+  color: var(--color-gold);
+}
+.uppercase {
+  text-transform: uppercase;
+}
+.italic {
+  font-style: italic;
+}
+.underline {
+  text-decoration-line: underline;
+}
+.decoration-gold\/60 {
+  text-decoration-color: color-mix(in srgb, #E09A2B 60%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    text-decoration-color: color-mix(in oklab, var(--color-gold) 60%, transparent);
+  }
+}
+.underline-offset-4 {
+  text-underline-offset: 4px;
+}
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.opacity-\[0\.06\] {
+  opacity: 0.06;
+}
+.shadow {
+  --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.shadow-2xl {
+  --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.shadow-md {
+  --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.shadow-sm {
+  --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.ring-2 {
+  --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.ring-espresso {
+  --tw-ring-color: var(--color-espresso);
+}
+.blur-2xl {
+  --tw-blur: blur(var(--blur-2xl));
+  filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+}
+.blur-3xl {
+  --tw-blur: blur(var(--blur-3xl));
+  filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+}
+.transition-all {
+  transition-property: all;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.transition-transform {
+  transition-property: transform, translate, scale, rotate;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.duration-300 {
+  --tw-duration: 300ms;
+  transition-duration: 300ms;
+}
+.group-hover\:scale-105 {
+  &:is(:where(.group):hover *) {
+    @media (hover: hover) {
+      --tw-scale-x: 105%;
+      --tw-scale-y: 105%;
+      --tw-scale-z: 105%;
+      scale: var(--tw-scale-x) var(--tw-scale-y);
+    }
+  }
+}
+.group-hover\:text-gold {
+  &:is(:where(.group):hover *) {
+    @media (hover: hover) {
+      color: var(--color-gold);
+    }
+  }
+}
+.selection\:bg-gold {
+  & *::selection {
+    background-color: var(--color-gold);
+  }
+  &::selection {
+    background-color: var(--color-gold);
+  }
+}
+.selection\:text-espresso {
+  & *::selection {
+    color: var(--color-espresso);
+  }
+  &::selection {
+    color: var(--color-espresso);
+  }
+}
+.placeholder\:text-espresso\/45 {
+  &::placeholder {
+    color: color-mix(in srgb, #1E1200 45%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-espresso) 45%, transparent);
+    }
+  }
+}
+.hover\:scale-105 {
+  &:hover {
+    @media (hover: hover) {
+      --tw-scale-x: 105%;
+      --tw-scale-y: 105%;
+      --tw-scale-z: 105%;
+      scale: var(--tw-scale-x) var(--tw-scale-y);
+    }
+  }
+}
+.hover\:border-gold {
+  &:hover {
+    @media (hover: hover) {
+      border-color: var(--color-gold);
+    }
+  }
+}
+.hover\:border-gold\/50 {
+  &:hover {
+    @media (hover: hover) {
+      border-color: color-mix(in srgb, #E09A2B 50%, transparent);
+      @supports (color: color-mix(in lab, red, red)) {
+        border-color: color-mix(in oklab, var(--color-gold) 50%, transparent);
+      }
+    }
+  }
+}
+.hover\:border-gold\/60 {
+  &:hover {
+    @media (hover: hover) {
+      border-color: color-mix(in srgb, #E09A2B 60%, transparent);
+      @supports (color: color-mix(in lab, red, red)) {
+        border-color: color-mix(in oklab, var(--color-gold) 60%, transparent);
+      }
+    }
+  }
+}
+.hover\:bg-espresso {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--color-espresso);
+    }
+  }
+}
+.hover\:bg-espresso-light {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--color-espresso-light);
+    }
+  }
+}
+.hover\:bg-gold {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--color-gold);
+    }
+  }
+}
+.hover\:bg-gold-hover {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--color-gold-hover);
+    }
+  }
+}
+.hover\:bg-gold\/15 {
+  &:hover {
+    @media (hover: hover) {
+      background-color: color-mix(in srgb, #E09A2B 15%, transparent);
+      @supports (color: color-mix(in lab, red, red)) {
+        background-color: color-mix(in oklab, var(--color-gold) 15%, transparent);
+      }
+    }
+  }
+}
+.hover\:bg-red-600 {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--color-red-600);
+    }
+  }
+}
+.hover\:text-gold {
+  &:hover {
+    @media (hover: hover) {
+      color: var(--color-gold);
+    }
+  }
+}
+.hover\:text-gold-hover {
+  &:hover {
+    @media (hover: hover) {
+      color: var(--color-gold-hover);
+    }
+  }
+}
+.hover\:underline {
+  &:hover {
+    @media (hover: hover) {
+      text-decoration-line: underline;
+    }
+  }
+}
+.hover\:shadow-md {
+  &:hover {
+    @media (hover: hover) {
+      --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+      box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+    }
+  }
+}
+.hover\:shadow-gold\/20 {
+  &:hover {
+    @media (hover: hover) {
+      --tw-shadow-color: color-mix(in srgb, #E09A2B 20%, transparent);
+      @supports (color: color-mix(in lab, red, red)) {
+        --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-gold) 20%, transparent) var(--tw-shadow-alpha), transparent);
+      }
+    }
+  }
+}
+.focus\:border-gold {
+  &:focus {
+    border-color: var(--color-gold);
+  }
+}
+.focus\:outline-none {
+  &:focus {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
+}
+.focus-visible\:outline-2 {
+  &:focus-visible {
+    outline-style: var(--tw-outline-style);
+    outline-width: 2px;
+  }
+}
+.focus-visible\:outline-gold {
+  &:focus-visible {
+    outline-color: var(--color-gold);
+  }
+}
+.sm\:right-6 {
+  @media (width >= 40rem) {
+    right: calc(var(--spacing) * 6);
+  }
+}
+.sm\:bottom-6 {
+  @media (width >= 40rem) {
+    bottom: calc(var(--spacing) * 6);
+  }
+}
+.sm\:block {
+  @media (width >= 40rem) {
+    display: block;
+  }
+}
+.sm\:max-w-md {
+  @media (width >= 40rem) {
+    max-width: var(--container-md);
+  }
+}
+.sm\:flex-row {
+  @media (width >= 40rem) {
+    flex-direction: row;
+  }
+}
+.sm\:gap-8 {
+  @media (width >= 40rem) {
+    gap: calc(var(--spacing) * 8);
+  }
+}
+.sm\:p-7 {
+  @media (width >= 40rem) {
+    padding: calc(var(--spacing) * 7);
+  }
+}
+.sm\:p-9 {
+  @media (width >= 40rem) {
+    padding: calc(var(--spacing) * 9);
+  }
+}
+.sm\:p-12 {
+  @media (width >= 40rem) {
+    padding: calc(var(--spacing) * 12);
+  }
+}
+.sm\:px-6 {
+  @media (width >= 40rem) {
+    padding-inline: calc(var(--spacing) * 6);
+  }
+}
+.sm\:py-24 {
+  @media (width >= 40rem) {
+    padding-block: calc(var(--spacing) * 24);
+  }
+}
+.sm\:py-28 {
+  @media (width >= 40rem) {
+    padding-block: calc(var(--spacing) * 28);
+  }
+}
+.sm\:text-3xl {
+  @media (width >= 40rem) {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+}
+.sm\:text-4xl {
+  @media (width >= 40rem) {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+  }
+}
+.sm\:text-5xl {
+  @media (width >= 40rem) {
+    font-size: var(--text-5xl);
+    line-height: var(--tw-leading, var(--text-5xl--line-height));
+  }
+}
+.sm\:text-base {
+  @media (width >= 40rem) {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+}
+.sm\:text-lg {
+  @media (width >= 40rem) {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+}
+.sm\:text-xl {
+  @media (width >= 40rem) {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+}
+.sm\:text-\[11px\] {
+  @media (width >= 40rem) {
+    font-size: 11px;
+  }
+}
+.md\:col-span-2 {
+  @media (width >= 48rem) {
+    grid-column: span 2 / span 2;
+  }
+}
+.md\:w-auto {
+  @media (width >= 48rem) {
+    width: auto;
+  }
+}
+.md\:grid-cols-2 {
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.md\:flex-row {
+  @media (width >= 48rem) {
+    flex-direction: row;
+  }
+}
+.md\:items-center {
+  @media (width >= 48rem) {
+    align-items: center;
+  }
+}
+.md\:border-t-0 {
+  @media (width >= 48rem) {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 0px;
+  }
+}
+.md\:border-l {
+  @media (width >= 48rem) {
+    border-left-style: var(--tw-border-style);
+    border-left-width: 1px;
+  }
+}
+.md\:pt-0 {
+  @media (width >= 48rem) {
+    padding-top: calc(var(--spacing) * 0);
+  }
+}
+.md\:pl-8 {
+  @media (width >= 48rem) {
+    padding-left: calc(var(--spacing) * 8);
+  }
+}
+.md\:text-right {
+  @media (width >= 48rem) {
+    text-align: right;
+  }
+}
+.lg\:col-span-3 {
+  @media (width >= 64rem) {
+    grid-column: span 3 / span 3;
+  }
+}
+.lg\:col-span-7 {
+  @media (width >= 64rem) {
+    grid-column: span 7 / span 7;
+  }
+}
+.lg\:flex {
+  @media (width >= 64rem) {
+    display: flex;
+  }
+}
+.lg\:hidden {
+  @media (width >= 64rem) {
+    display: none;
+  }
+}
+.lg\:grid-cols-3 {
+  @media (width >= 64rem) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.lg\:grid-cols-12 {
+  @media (width >= 64rem) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+.lg\:px-8 {
+  @media (width >= 64rem) {
+    padding-inline: calc(var(--spacing) * 8);
+  }
+}
+.lg\:py-32 {
+  @media (width >= 64rem) {
+    padding-block: calc(var(--spacing) * 32);
+  }
+}
+.lg\:text-6xl {
+  @media (width >= 64rem) {
+    font-size: var(--text-6xl);
+    line-height: var(--tw-leading, var(--text-6xl--line-height));
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-duration: initial;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
+      --tw-outline-style: solid;
+    }
+  }
+}
+
+    </style>
+    <style>
+        /* Subtiele custom scrollbar en overgangen */
+        body {
+            background-color: #FAF8F4;
+            color: #1E1200;
+            font-family: 'Inter', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+        /* Stijl voor geselecteerde woningtype radio kaart */
+        input[type="radio"]:checked + .radio-card {
+            border-color: #E09A2B;
+            background-color: #FFFBF2;
+            box-shadow: 0 0 0 1px #E09A2B;
+        }
+        input[type="radio"]:checked + .radio-card .radio-dot {
+            border-color: #E09A2B;
+            background-color: #E09A2B;
+        }
+        input[type="radio"]:checked + .radio-card .radio-icon {
+            color: #E09A2B;
+        }
+        /* Dienst item hover animatie */
+        .service-item {
+            transition: all 0.2s ease;
+        }
+        .service-item:hover {
+            transform: translateX(4px);
+            color: #E09A2B;
+        }
+        /* Toast notificatie animatie */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .toast-show {
+            animation: fadeInUp 0.25s ease-out forwards;
+        }
+        /* AI chatvenster animatie */
+        @keyframes chatPopIn {
+            from { opacity: 0; transform: translateY(14px) scale(0.97); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .chat-pop-in {
+            animation: chatPopIn 0.2s ease-out forwards;
+        }
+    </style>
+<style>
+.lmb-gallery{max-width:660px;margin:auto}.lmb-gallery-frame{position:relative;background:#1E1200;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;height:min(72vh,640px);min-height:320px}.lmb-gallery-frame img{display:block;max-height:100%;max-width:100%;width:100%;height:100%;object-fit:contain}.lmb-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(30,18,0,.85);color:#fff;border:1px solid #E09A2B;border-radius:50%;width:44px;height:44px;font-size:23px;cursor:pointer;display:grid;place-items:center}.lmb-arrow:hover,.lmb-arrow:focus-visible{background:#E09A2B;color:#1E1200}.lmb-arrow-left{left:12px}.lmb-arrow-right{right:12px}.lmb-counter{text-align:center;color:#665b4d;font-size:13px;margin-top:12px}
+</style>
+<style>.lmb-language{display:flex;align-items:center;gap:7px;color:#D4AF6A;font:600 12px Inter,system-ui,sans-serif;white-space:nowrap;margin-left:auto;margin-right:14px}.lmb-language a{color:#D4AF6A;text-decoration:none;padding:6px 3px}.lmb-language a[aria-current="page"]{color:#fff;text-decoration:underline;text-underline-offset:4px}.lmb-language a:focus-visible{outline:2px solid #E09A2B}@media(min-width:1024px){.lmb-language{margin-left:14px;margin-right:0;order:2}}</style>
+<style>
+/* Fullscreen mode for the existing local chatbot. */
+#aiChatWindow.lmb-chat-fullscreen {position:fixed!important;inset:0!important;width:100vw!important;max-width:none!important;height:100vh!important;height:100dvh!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;z-index:9999!important;animation:none!important;}
+#aiChatWindow.lmb-chat-fullscreen #aiChatMessages {width:100%;padding-left:max(16px,calc((100% - 840px)/2));padding-right:max(16px,calc((100% - 840px)/2));}
+#aiChatWindow.lmb-chat-fullscreen form {width:100%;}
+#aiChatWidget:has(#aiChatWindow.lmb-chat-fullscreen) {z-index:9999!important;}
+#aiChatWidget:has(#aiChatWindow.lmb-chat-fullscreen) #aiChatToggleBtn {display:none;}
+</style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-espresso">
+
+    <!-- ================= NAVIGATIEBALK ================= -->
+    <header class="sticky top-0 z-50 bg-espresso text-cream border-b border-gold shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo Links -->
+                <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
+                    <!-- Strak SVG-lijntekening logo van huis met stippellijnen -->
+                    <svg width="52" height="38" viewBox="0 0 120 88" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0 transition-transform duration-300 group-hover:scale-105">
+                        <!-- Horizontale stippellijnen (maatvoering) -->
+                        <line x1="6" y1="22" x2="114" y2="22" stroke="#E09A2B" stroke-width="2.2" stroke-dasharray="5 5"/>
+                        <line x1="6" y1="74" x2="114" y2="74" stroke="#E09A2B" stroke-width="2.2" stroke-dasharray="5 5"/>
+                        <!-- Verticale hulplijnen -->
+                        <line x1="18" y1="8" x2="18" y2="82" stroke="#E09A2B" stroke-width="2.2"/>
+                        <line x1="46" y1="8" x2="46" y2="82" stroke="#E09A2B" stroke-width="2.2" stroke-dasharray="5 5"/>
+                        <line x1="100" y1="30" x2="100" y2="82" stroke="#E09A2B" stroke-width="2.2"/>
+                        <!-- Linker gebouwdeel -->
+                        <path d="M18 74 V14 L46 28 V42" stroke="#E09A2B" stroke-width="2.6" stroke-linejoin="round"/>
+                        <!-- Linker raam -->
+                        <rect x="25" y="34" width="14" height="16" stroke="#E09A2B" stroke-width="2.2"/>
+                        <line x1="25" y1="48" x2="39" y2="36" stroke="#E09A2B" stroke-width="1.8"/>
+                        <!-- Rechter huis / dak -->
+                        <path d="M46 42 L64 16 L84 16 L108 62" stroke="#E09A2B" stroke-width="2.6" stroke-linejoin="round"/>
+                        <path d="M72 16 L100 66 V74" stroke="#E09A2B" stroke-width="2.2"/>
+                        <!-- Deur -->
+                        <path d="M54 74 V49 H72 V74" stroke="#E09A2B" stroke-width="2.4"/>
+                        <line x1="50" y1="49" x2="76" y2="49" stroke="#E09A2B" stroke-width="2.2"/>
+                        <!-- Rechter raam -->
+                        <rect x="80" y="38" width="14" height="15" stroke="#E09A2B" stroke-width="2.2"/>
+                        <line x1="80" y1="51" x2="94" y2="40" stroke="#E09A2B" stroke-width="1.8"/>
+                        <!-- Fundering / grondlijn -->
+                        <line x1="10" y1="74" x2="110" y2="74" stroke="#E09A2B" stroke-width="2.6"/>
+                    </svg>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-serif text-lg sm:text-xl tracking-[0.14em] text-cream font-medium">LET ME BOUW</span>
+                        <span class="font-serif text-[10px] sm:text-[11px] tracking-[0.26em] text-champagne mt-1">SINCE 2015</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigatie -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-normal">
+                    <a href="#over" class="text-cream/90 hover:text-gold transition-colors">Over Let me bouw</a>
+                    <a href="#diensten" class="text-cream/90 hover:text-gold transition-colors">Wat kan Let me bouw</a>
+                    <a href="#waarom" class="text-cream/90 hover:text-gold transition-colors">Waarom Let me bouw</a>
+                    <a href="#contact" class="text-cream/90 hover:text-gold transition-colors">Contact en support</a>
+                    <a href="#afspraak" class="bg-gold hover:bg-gold-hover text-espresso font-semibold px-5 py-2.5 rounded-lg transition-all shadow-md hover:shadow-gold/20">
+                        Afspraak maken
+                    </a>
+                </nav>
+
+                <div class="lmb-language" aria-label="Taal / Language"><a href="index.html" lang="nl" aria-current="page">NL</a><span aria-hidden="true">|</span><a href="en.html" lang="en">EN</a></div>
+                <!-- Mobiele Hamburgermenu Knop -->
+                <button id="mobileMenuBtn" type="button" aria-controls="mobileMenu" aria-expanded="false" aria-label="Menu openen" class="lg:hidden p-2 rounded-lg text-cream hover:text-gold hover:bg-espresso-light transition-colors">
+                    <svg id="menuIconOpen" class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                    <svg id="menuIconClose" class="w-7 h-7 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobiel Menu Dropdown -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-espresso-light border-t border-gold/25">
+            <div class="px-4 py-4 space-y-2 flex flex-col">
+                <a href="#over" class="mobile-nav-link px-3 py-2.5 rounded-lg text-cream hover:text-gold hover:bg-espresso transition-colors">Over Let me bouw</a>
+                <a href="#diensten" class="mobile-nav-link px-3 py-2.5 rounded-lg text-cream hover:text-gold hover:bg-espresso transition-colors">Wat kan Let me bouw</a>
+                <a href="#waarom" class="mobile-nav-link px-3 py-2.5 rounded-lg text-cream hover:text-gold hover:bg-espresso transition-colors">Waarom Let me bouw</a>
+                <a href="#contact" class="mobile-nav-link px-3 py-2.5 rounded-lg text-cream hover:text-gold hover:bg-espresso transition-colors">Contact en support</a>
+                <a href="#afspraak" class="mobile-nav-link mt-2 bg-gold hover:bg-gold-hover text-espresso font-semibold px-4 py-3 rounded-lg text-center transition-colors">
+                    Afspraak maken
+                </a>
+            </div>
+        </div>
+    </header>
+    <!-- Kijkadvies op de homepage / Homepage viewing recommendation -->
+    <aside aria-label="Kijktip voor de beste ervaring" class="bg-[#FFF7E8] border-y border-[#D4AF6A]/50 text-[#3B2B22]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-start sm:items-center gap-3">
+        <span aria-hidden="true" class="text-[#A46B1D] text-xl leading-none mt-0.5">▣</span>
+        <p class="text-sm leading-relaxed"><strong class="font-semibold">Kijktip voor de beste ervaring:</strong> Wij adviseren deze website te bekijken op een laptop, desktop of breed scherm. Op mobiel blijft de website ook toegankelijk.</p>
+      </div>
+    </aside>
+
+
+    <!-- ================= 1. HERO-SECTIE ================= -->
+    <section class="relative bg-espresso text-cream overflow-hidden">
+        <!-- Subtiele architectonische raster-achtergrond -->
+        <div class="absolute inset-0 opacity-[0.06]" style="background-image: linear-gradient(#E09A2B 1px, transparent 1px), linear-gradient(90deg, #E09A2B 1px, transparent 1px); background-size: 48px 48px;"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-champagne/40 bg-espresso-light/80 text-champagne text-xs tracking-[0.2em] uppercase mb-6">
+                    <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                    Bouw- &amp; Klusbedrijf • Sinds 2015
+                </div>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium leading-[1.12] tracking-tight text-cream">
+                    Technisch vakmanschap, met aandacht voor jouw thuis.
+                </h1>
+                <p class="mt-6 text-base sm:text-lg text-cream/80 leading-relaxed max-w-2xl">
+                    Met een studie civiele techniek en 8 jaar praktijkervaring bouw ik aan het huis waar je weer verliefd op wordt.
+                </p>
+                <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                    <a href="#afspraak" class="inline-flex items-center justify-center bg-gold hover:bg-gold-hover text-espresso font-semibold px-7 py-3.5 rounded-lg transition-all shadow-lg text-center">
+                        Afspraak maken
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                        </svg>
+                    </a>
+                    <a href="#diensten" class="inline-flex items-center justify-center border border-champagne/60 hover:border-gold text-cream hover:text-gold font-medium px-7 py-3.5 rounded-lg transition-all text-center">
+                        Bekijk diensten
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Dunne gouden accentlijn onder hero -->
+        <div class="h-px w-full bg-gradient-to-r from-transparent via-gold/60 to-transparent"></div>
+    </section>
+
+    <!-- ================= 2. OVER LET ME BOUW ================= -->
+    <section id="over" class="py-20 sm:py-24 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7">
+                    <span class="text-gold text-xs font-semibold tracking-[0.22em] uppercase">Over Let me bouw</span>
+                    <h2 class="mt-3 font-serif text-3xl sm:text-4xl text-espresso font-medium">
+                        Vakmanschap met een technisch fundament
+                    </h2>
+                    <div class="w-16 h-0.5 bg-gold my-6"></div>
+                    <p class="text-espresso/80 leading-relaxed text-base sm:text-lg">
+                        Vijftien jaar geleden studeerde ik <strong class="text-espresso font-semibold">civiele techniek</strong>. Die technische basis – inzicht in constructies, materialen en nauwkeurig werken – neem ik nog elke dag mee de klusvloer op. Inmiddels werk ik al <strong class="text-espresso font-semibold">8 jaar met veel passie in het klusbedrijf</strong>, waar ik talloze woningen, badkamers, keukens en ruimtes heb mogen vernieuwen en verbeteren.
+                    </p>
+                    <p class="mt-4 text-espresso/80 leading-relaxed text-base sm:text-lg">
+                        Toen mijn dochter werd geboren, besloot ik de stap te zetten om volledig zelfstandig aan de slag te gaan. Voor mij betekent <strong class="text-espresso font-semibold">Let me bouw</strong> niet zomaar een klus klaren, maar werken met aandacht, eerlijkheid en trots – alsof ik aan mijn eigen huis werk.
+                    </p>
+                    <p class="mt-4 text-espresso/80 leading-relaxed text-base sm:text-lg">
+                        Goed vakmanschap begint bij goed gereedschap. Daarom bestaat <strong class="text-espresso font-semibold">75% van mijn gereedschap uit topkwaliteit DeWalt</strong>, zodat ik elke klus strak, snel en duurzaam kan afleveren.
+                    </p>
+                </div>
+            </div>
+            <div class="max-w-3xl mx-auto mt-14" id="vakmanschapFotos">
+                <div class="text-center mb-8">
+                    <span class="text-gold text-xs font-semibold tracking-[0.22em] uppercase">Een kijkje in ons werk</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl text-espresso mt-3">Vakmanschap in beeld</h3>
+                    <p class="mt-4 text-espresso/75 leading-relaxed">Een mooie badkamer zit in de details. Van de strakke tegelafwerking en de glazen douchecabine tot het zorgvuldig ingepaste sanitair: deze foto's laten zien hoeveel aandacht er in de afwerking van een ruimte kan zitten. Bekijk de verschillende hoeken van dit badkamerproject.</p>
+                </div>
+                <div class="lmb-gallery" aria-label="Fotogalerij badkamerproject">
+                    <div class="lmb-gallery-frame">
+                        <img id="lmbGalleryImage" src="fotos/bad-3.jpg" alt="Badkamer met glazen douchecabine, toilet en grote lichte tegels" loading="lazy">
+                        <button id="lmbPrev" class="lmb-arrow lmb-arrow-left" type="button" aria-label="Vorige foto">&#10094;</button>
+                        <button id="lmbNext" class="lmb-arrow lmb-arrow-right" type="button" aria-label="Volgende foto">&#10095;</button>
+                    </div>
+                    <p id="lmbGalleryCounter" class="lmb-counter" aria-live="polite">Foto 1 van 7</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3. WAT KAN LET ME BOUW (DIENSTEN) ================= -->
+    <section id="diensten" class="py-20 sm:py-24 bg-white border-t border-espresso/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold text-xs font-semibold tracking-[0.22em] uppercase">Ons vakgebied</span>
+                <h2 class="mt-3 font-serif text-3xl sm:text-4xl text-espresso font-medium">Wat kan Let me bouw?</h2>
+                <p class="mt-3 text-espresso/70">
+                    Van complete renovaties tot kleine klussen in en om het huis. Klik op een dienst om naar het maken van een afspraak te gaan.
+                </p>
+            </div>
+            <!-- Gevuld via JavaScript (initServices) -->
+            <div id="servicesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8"></div>
+        </div>
+    </section>
+
+    <!-- ================= 4. WAAROM LET ME BOUW ================= -->
+    <section id="waarom" class="py-20 sm:py-24 bg-surface border-t border-espresso/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-gold text-xs font-semibold tracking-[0.22em] uppercase">Onze belofte</span>
+                <h2 class="mt-3 font-serif text-3xl sm:text-4xl text-espresso font-medium">Waarom Let me bouw?</h2>
+                <p class="mt-3 text-espresso/70">
+                    Duidelijke afspraken, technisch inzicht en een afwerking waar je jarenlang plezier van hebt.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Kaart 1 -->
+                <div class="bg-white rounded-2xl p-7 border border-espresso/10 hover:border-gold/60 transition-all hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-espresso text-gold flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl text-espresso font-semibold mb-2">Technisch inzicht</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Dankzij mijn studie civiele techniek kijk ik verder dan alleen de afwerking. Je krijgt een stevige, duurzame oplossing.</p>
+                </div>
+                <!-- Kaart 2 -->
+                <div class="bg-white rounded-2xl p-7 border border-espresso/10 hover:border-gold/60 transition-all hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-espresso text-gold flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl text-espresso font-semibold mb-2">8 jaar praktijkervaring</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Van complete badkamer- en woningrenovaties tot de kleinste klussen in huis – ervaring met uiteenlopende projecten.</p>
+                </div>
+                <!-- Kaart 3 -->
+                <div class="bg-white rounded-2xl p-7 border border-espresso/10 hover:border-gold/60 transition-all hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-espresso text-gold flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl text-espresso font-semibold mb-2">Persoonlijk &amp; betrokken</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Eén vast aanspreekpunt van start tot oplevering. Geen gedoe, maar duidelijke afspraken en netjes werk.</p>
+                </div>
+                <!-- Kaart 4 -->
+                <div class="bg-white rounded-2xl p-7 border border-espresso/10 hover:border-gold/60 transition-all hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-espresso text-gold flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl text-espresso font-semibold mb-2">Oog voor detail</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Pas als jij trots bent op het resultaat, is mijn klus geslaagd. Elke ruimte wordt netjes en verzorgd opgeleverd.</p>
+                </div>
+                <!-- Kaart 5 -->
+                <div class="bg-white rounded-2xl p-7 border border-espresso/10 hover:border-gold/60 transition-all hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-espresso text-gold flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl text-espresso font-semibold mb-2">Veelzijdig inzetbaar</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Meer dan 50 verschillende diensten onder één dak, zodat je niet voor elke klus iemand anders hoeft te zoeken.</p>
+                </div>
+                <!-- Kaart 6 -->
+                <div class="bg-white rounded-2xl p-7 border border-espresso/10 hover:border-gold/60 transition-all hover:shadow-md">
+                    <div class="w-12 h-12 rounded-xl bg-espresso text-gold flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl text-espresso font-semibold mb-2">Eerlijk &amp; betrouwbaar</h3>
+                    <p class="text-sm text-espresso/75 leading-relaxed">Heldere communicatie en eerlijk advies, met aandacht gewerkt alsof het voor mijn eigen gezin is.</p>
+                </div>
+
+                <!-- Kaart 7: Topkwaliteit Gereedschap (DeWalt) - Opvallende highlight kaart -->
+                <div class="md:col-span-2 lg:col-span-3 bg-espresso text-cream rounded-2xl p-7 sm:p-9 border border-gold/60 shadow-xl flex flex-col md:flex-row items-start md:items-center gap-6 relative overflow-hidden">
+                    <div class="absolute -right-12 -bottom-12 w-48 h-48 bg-gold/10 rounded-full blur-2xl pointer-events-none"></div>
+                    <div class="w-16 h-16 rounded-2xl bg-gold/15 border border-gold/50 text-gold flex items-center justify-center shrink-0">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <div class="flex-1">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/20 border border-gold/40 text-champagne text-xs font-semibold tracking-[0.16em] uppercase mb-3">
+                            <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                            75% Topkwaliteit DeWalt
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl text-cream font-medium mb-2">Topkwaliteit Gereedschap</h3>
+                        <p class="text-sm sm:text-base text-cream/80 leading-relaxed max-w-3xl">
+                            75% van mijn gereedschap is van topkwaliteit <strong class="text-gold font-semibold">DeWalt</strong>. Professioneel en betrouwbaar gereedschap zorgt voor een strakker, sneller en duurzamer eindresultaat — zodat elk project in jouw huis met maximale precisie wordt uitgevoerd.
+                        </p>
+                        <p class="text-xs text-champagne/75 italic mt-3">
+                            dit product is niet gesponserd
+                        </p>
+                    </div>
+                    <div class="shrink-0 text-left md:text-right border-t md:border-t-0 md:border-l border-gold/25 pt-4 md:pt-0 md:pl-8 w-full md:w-auto">
+                        <div class="font-serif text-4xl sm:text-5xl text-gold font-semibold leading-none">75%</div>
+                        <div class="text-xs text-champagne tracking-[0.2em] uppercase mt-1.5">DeWalt</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 5. AFSPRAAK MAKEN ================= -->
+    <section id="afspraak" class="py-20 sm:py-24 bg-white border-t border-espresso/10">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-surface rounded-2xl p-8 sm:p-12 border border-espresso/10 shadow-sm text-center">
+                <span class="text-gold text-xs font-semibold tracking-[0.22em] uppercase">Plan uw klus</span>
+                <h2 class="mt-3 font-serif text-3xl sm:text-4xl text-espresso font-medium">Afspraak maken</h2>
+                <p class="mt-5 text-base sm:text-lg text-espresso/80 leading-relaxed">
+                    <a href="https://www.werkspot.nl/send-request-to/let-me-bouw" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-gold-hover font-semibold underline decoration-gold/60 underline-offset-4 transition-colors">
+                        klik hier
+                    </a> om een afspraak te maken
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 6. CONTACT EN SUPPORT ================= -->
+    <section id="contact" class="py-20 bg-surface border-t border-espresso/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-gold text-xs font-semibold tracking-[0.22em] uppercase">Hulp &amp; vragen</span>
+                <h2 class="mt-3 font-serif text-3xl sm:text-4xl text-espresso font-medium">Contact en support</h2>
+                <p class="mt-3 text-espresso/70">
+                    Heeft u een vraag over een mogelijke klus, lopend project of offerte? Neem gerust contact met ons op.
+                </p>
+            </div>
+            <div class="max-w-2xl mx-auto bg-white rounded-2xl p-7 border border-espresso/10 shadow-sm text-center">
+                <p class="text-sm text-espresso/75">
+                    Storingen of technische problemen met de website? Mail naar
+                    <a href="mailto:ryanvisionfilm@gmail.com" class="text-gold font-semibold hover:underline">ryanvisionfilm@gmail.com</a>.
+                </p>
+                <p class="text-sm text-espresso/75 mt-2">
+                    Vragen mogen naar
+                    <a href="mailto:letmebouw@gmail.com" class="text-gold font-semibold hover:underline">letmebouw@gmail.com</a>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-espresso text-cream border-t border-gold/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-3.5">
+                    <svg width="44" height="32" viewBox="0 0 120 88" fill="none" xmlns="http://www.w3.org/2000/svg" class="shrink-0">
+                        <line x1="6" y1="22" x2="114" y2="22" stroke="#E09A2B" stroke-width="2.2" stroke-dasharray="5 5"/>
+                        <line x1="6" y1="74" x2="114" y2="74" stroke="#E09A2B" stroke-width="2.2" stroke-dasharray="5 5"/>
+                        <line x1="18" y1="8" x2="18" y2="82" stroke="#E09A2B" stroke-width="2.2"/>
+                        <line x1="46" y1="8" x2="46" y2="82" stroke="#E09A2B" stroke-width="2.2" stroke-dasharray="5 5"/>
+                        <line x1="100" y1="30" x2="100" y2="82" stroke="#E09A2B" stroke-width="2.2"/>
+                        <path d="M18 74 V14 L46 28 V42" stroke="#E09A2B" stroke-width="2.6" stroke-linejoin="round"/>
+                        <rect x="25" y="34" width="14" height="16" stroke="#E09A2B" stroke-width="2.2"/>
+                        <path d="M46 42 L64 16 L84 16 L108 62" stroke="#E09A2B" stroke-width="2.6" stroke-linejoin="round"/>
+                        <path d="M54 74 V49 H72 V74" stroke="#E09A2B" stroke-width="2.4"/>
+                        <rect x="80" y="38" width="14" height="15" stroke="#E09A2B" stroke-width="2.2"/>
+                        <line x1="10" y1="74" x2="110" y2="74" stroke="#E09A2B" stroke-width="2.6"/>
+                    </svg>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-serif text-base tracking-[0.14em] text-cream">LET ME BOUW</span>
+                        <span class="font-serif text-[10px] tracking-[0.26em] text-champagne mt-1">SINCE 2015</span>
+                    </div>
+                </div>
+
+                <p class="text-sm text-cream/70 text-center">
+                    Betrouwbaar vakmanschap voor elke klus, onderhoud en renovatie.
+                </p>
+
+                <div class="text-xs text-champagne/90">
+                    &copy; 2026 Let me bouw — Since 2015
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast notificatie (in plaats van alert) -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden bg-espresso text-cream border border-gold px-5 py-3 rounded-xl shadow-2xl text-sm font-medium"></div>
+
+    <!-- ================= LOKALE WEBSITE-ASSISTENT ================= -->
+    <div id="aiChatWidget" class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end">
+        <!-- Uitgeklapt chatvenster -->
+        <div id="aiChatWindow" class="hidden chat-pop-in mb-3 w-[calc(100vw-2.5rem)] max-w-sm sm:max-w-md rounded-2xl overflow-hidden bg-surface border border-gold/70 shadow-2xl flex flex-col max-h-[75vh]">
+            <!-- Header met Let me bouw logo als profielfoto -->
+            <div class="bg-espresso text-cream px-4 py-3.5 border-b border-gold/50 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-10 h-10 rounded-full bg-espresso-light border border-gold/70 flex items-center justify-center shrink-0 overflow-hidden">
+                        <svg width="32" height="24" viewBox="0 0 120 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="6" y1="22" x2="114" y2="22" stroke="#E09A2B" stroke-width="3" stroke-dasharray="6 6"/>
+                            <path d="M18 74 V14 L46 28 V42" stroke="#E09A2B" stroke-width="3.2" stroke-linejoin="round"/>
+                            <path d="M46 42 L64 16 L84 16 L108 62" stroke="#E09A2B" stroke-width="3.2" stroke-linejoin="round"/>
+                            <path d="M54 74 V49 H72 V74" stroke="#E09A2B" stroke-width="3"/>
+                            <line x1="10" y1="74" x2="110" y2="74" stroke="#E09A2B" stroke-width="3.2"/>
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="font-serif text-sm font-semibold text-cream truncate">Let me bouw Website-assistent</div>
+                        <div class="flex items-center gap-1.5 text-[11px] text-champagne">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 inline-block"></span>
+                            <span>Websitehulp • Vaste antwoorden</span>
+                        </div>
+                    </div>
+                </div>
+                <button id="aiChatFullscreenBtn" type="button" aria-label="Volledig scherm in- of uitschakelen" title="Volledig scherm" aria-pressed="false" class="text-cream/75 hover:text-gold p-1.5 rounded-lg transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold" style="font-size:20px;line-height:1" >⛶</button>
+                <button id="aiChatCloseBtn" type="button" aria-label="Chat sluiten" class="text-cream/75 hover:text-gold p-1.5 rounded-lg transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Berichtenlijst -->
+            <div role="note" class="px-4 py-2.5 bg-gold/15 border-b border-gold/40 text-espresso text-xs leading-relaxed" style="background:#fff3d7;color:#352200;border-bottom:1px solid #d6a748;">
+                  <strong>Let op:</strong> Deze chatbot weet niet alles en kan onvolledige of onjuiste antwoorden geven. Controleer belangrijke informatie en neem bij twijfel contact op via <a href="mailto:letmebouw@gmail.com" class="underline">letmebouw@gmail.com</a>.
+              </div>
+              <div id="aiChatMessages" class="flex-1 overflow-y-auto p-4 space-y-3 bg-surface text-sm min-h-0"></div>
+
+            <!-- Snelle suggestieknoppen -->
+            <div class="px-3.5 py-2.5 bg-white border-t border-espresso/10 flex flex-wrap gap-1.5 shrink-0">
+                <button type="button" data-quick="Welke diensten bieden jullie aan?" class="ai-quick-btn text-[11px] leading-tight px-2.5 py-1.5 rounded-full bg-surface hover:bg-gold/15 text-espresso border border-espresso/15 transition-colors">
+                    Diensten
+                </button>
+                <button type="button" data-quick="Hoe maak ik een afspraak?" class="ai-quick-btn text-[11px] leading-tight px-2.5 py-1.5 rounded-full bg-surface hover:bg-gold/15 text-espresso border border-espresso/15 transition-colors">
+                    Afspraak
+                </button>
+                <button type="button" data-quick="Vertel over DeWalt gereedschap." class="ai-quick-btn text-[11px] leading-tight px-2.5 py-1.5 rounded-full bg-surface hover:bg-gold/15 text-espresso border border-espresso/15 transition-colors">
+                    DeWalt &amp; over ons
+                </button>
+                <button type="button" data-quick="Wat zijn de contact- en storingsadressen?" class="ai-quick-btn text-[11px] leading-tight px-2.5 py-1.5 rounded-full bg-surface hover:bg-gold/15 text-espresso border border-espresso/15 transition-colors">
+                    Contact
+                </button>
+            </div>
+
+            <!-- Invoerveld -->
+            <form id="aiChatForm" class="p-3 bg-white border-t border-espresso/10 flex items-center gap-2 shrink-0">
+                <input
+                    id="aiChatInput"
+                    type="text"
+                    required
+                    placeholder="Stel een vraag over Let me bouw..."
+                    class="flex-1 text-sm px-3.5 py-2.5 rounded-xl bg-surface border border-espresso/15 text-espresso placeholder:text-espresso/45 focus:outline-none focus:border-gold"
+                >
+                <button type="submit" aria-label="Verstuur vraag" class="bg-gold hover:bg-gold-hover text-espresso font-semibold px-3.5 py-2.5 rounded-xl transition-colors shrink-0">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+
+        <!-- Zwevende ronde launcher-knop met Let me bouw logo -->
+        <button id="aiChatToggleBtn" type="button" aria-label="Open Let me bouw website-assistent" class="group relative flex items-center gap-2.5 bg-espresso hover:bg-espresso-light text-cream border-2 border-gold rounded-full pl-1.5 pr-4 py-1.5 shadow-2xl transition-all hover:scale-105">
+            <span class="w-11 h-11 rounded-full bg-espresso-light border border-gold/70 flex items-center justify-center overflow-hidden shrink-0">
+                <svg width="34" height="25" viewBox="0 0 120 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <line x1="6" y1="22" x2="114" y2="22" stroke="#E09A2B" stroke-width="3" stroke-dasharray="6 6"/>
+                    <path d="M18 74 V14 L46 28 V42" stroke="#E09A2B" stroke-width="3.2" stroke-linejoin="round"/>
+                    <path d="M46 42 L64 16 L84 16 L108 62" stroke="#E09A2B" stroke-width="3.2" stroke-linejoin="round"/>
+                    <path d="M54 74 V49 H72 V74" stroke="#E09A2B" stroke-width="3"/>
+                    <line x1="10" y1="74" x2="110" y2="74" stroke="#E09A2B" stroke-width="3.2"/>
+                </svg>
+            </span>
+            <span class="text-left leading-tight hidden sm:block">
+                <span class="block text-xs font-semibold text-cream group-hover:text-gold transition-colors">Vraag de assistent</span>
+                <span class="block text-[10px] text-champagne">Let me bouw</span>
+            </span>
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 ring-2 ring-espresso"></span>
+        </button>
+    </div>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+/**
+         * Volledige dienstenlijst gegroepeerd in 6 categorieën
+         */
+        const serviceCategories = [
+            {
+                title: 'Verbouw & Renovatie',
+                items: [
+                    'Renovatie huis',
+                    'Garage (ver)bouwen',
+                    'Serre (ver)bouwen',
+                    'Vliering plaatsen of renoveren',
+                    'Binnenwand plaatsen',
+                    'Plafond plaatsen of verlagen',
+                    'Trap repareren of onderhoud',
+                    'Ombouw/koof plaatsen/vervangen',
+                    'Plinten plaatsen of vervangen',
+                    'Vensterbanken plaatsen of vervangen',
+                    'Metaalbewerking',
+                    'Openhaard repareren of onderhouden'
+                ]
+            },
+            {
+                title: 'Keuken, Badkamer & Sanitair',
+                items: [
+                    'Keuken (de)monteren en plaatsen',
+                    'Keukenkastjes repareren',
+                    'Afzuigkap installeren of vervangen',
+                    'Badkamer plaatsen of renoveren',
+                    'IKEA badkamer',
+                    'Douche of bad reparatie',
+                    'Toilet renovatie',
+                    'Reparatie witgoed',
+                    'Kitten'
+                ]
+            },
+            {
+                title: 'Dak, Gevel & Kozijnen',
+                items: [
+                    'Dakkapel of dakraam repareren',
+                    'Dakramen of lichtkoepels plaatsen of vervangen',
+                    'Dakgoten en/of regenpijp plaatsen of vervangen',
+                    'Boeidelen, windveren of rabatdelen vervangen of repareren',
+                    'Raamkozijnen plaatsen of vervangen',
+                    'Raamkozijnen repareren',
+                    'Glas zetten of vervangen',
+                    'Hor plaatsen of vervangen',
+                    'Binnen- of buitenluiken plaatsen of vervangen',
+                    'Luiken repareren'
+                ]
+            },
+            {
+                title: 'Deuren, Sloten & Buitenzonwering',
+                items: [
+                    'Binnendeur plaatsen of vervangen',
+                    'Buitendeur of verstevigde deur plaatsen of vervangen',
+                    'Buitendeuren repareren',
+                    'Deuren repareren',
+                    'Garagedeur plaatsen of vervangen',
+                    'Sloten plaatsen of repareren',
+                    'Binnenzonwering plaatsen of vervangen',
+                    'Kattenluikje plaatsen of verwijderen'
+                ]
+            },
+            {
+                title: 'Isolatie, Vocht & Afwerking',
+                items: [
+                    'Warmte isolatie',
+                    'Geluidsisolatie',
+                    'Waterdichte isolatie',
+                    'Brandwerende isolatie',
+                    'Opstijgend of doorslaand vocht bestrijden',
+                    'Vernissen of lakken (kozijnen, meubels)'
+                ]
+            },
+            {
+                title: 'Buitenwerk, Klussen & Transport',
+                items: [
+                    'Carport plaatsen',
+                    'Schutting of hek plaatsen',
+                    'Vlonders plaatsen of vervangen',
+                    'Diverse kleine klussen',
+                    'Gordijnrails ophangen',
+                    'Kunst of voorwerpen aan muur ophangen',
+                    'Verhuizen binnen hetzelfde gebouw',
+                    'Transport (piano, meubilair, voertuigen)',
+                    'Puin of meubilair afvoeren'
+                ]
+            }
+        ];
+
+
+        // Toast helper
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('toast-show');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('toast-show');
+            }, 3200);
+        }
+
+        // Render diensten in het grid én vul het dropdown-menu
+        function initServices() {
+            const grid = document.getElementById('servicesGrid');
+
+            if (!grid) {
+                return;
+            }
+
+            serviceCategories.forEach((category, idx) => {
+                // 1. Kaart aanmaken
+                let card, list;
+                if (grid) {
+                    card = document.createElement('div');
+                    card.className = 'bg-white rounded-2xl p-6 sm:p-7 border border-espresso/10 shadow-sm hover:border-gold/50 transition-all flex flex-col';
+
+                    const header = document.createElement('div');
+                    header.className = 'pb-4 mb-4 border-b border-espresso/10 flex items-center justify-between';
+                    header.innerHTML = `
+                        <h3 class="font-serif text-xl text-espresso font-semibold">${category.title}</h3>
+                        <span class="text-xs font-medium text-gold bg-surface px-2.5 py-1 rounded-full border border-gold/25">0${idx + 1}</span>
+                    `;
+                    card.appendChild(header);
+
+                    list = document.createElement('ul');
+                    list.className = 'space-y-2.5 flex-1';
+                }
+
+                category.items.forEach(item => {
+                    // Lijstitem dat klikbaar is
+                    if (list) {
+                        const li = document.createElement('li');
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        btn.className = 'service-item w-full text-left text-sm text-espresso/80 flex items-start gap-2.5 cursor-pointer py-0.5';
+                        btn.innerHTML = `
+                            <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+                            <span>${item}</span>
+                        `;
+                        btn.addEventListener('click', () => {
+                            const afspraakEl = document.getElementById('afspraak');
+                            if (afspraakEl) {
+                                afspraakEl.scrollIntoView({ behavior: 'smooth' });
+                            }
+                            showToast(`Dienst: ${item}. Maak een afspraak via Werkspot.`);
+                        });
+                        li.appendChild(btn);
+                        list.appendChild(li);
+                    }
+                });
+
+                if (grid && card && list) {
+                    card.appendChild(list);
+                    grid.appendChild(card);
+                }
+            });
+        }
+
+        // Mobiel menu toggle
+        function initMobileMenu() {
+            const btn = document.getElementById('mobileMenuBtn');
+            const menu = document.getElementById('mobileMenu');
+            const openIcon = document.getElementById('menuIconOpen');
+            const closeIcon = document.getElementById('menuIconClose');
+
+            if (!btn || !menu || !openIcon || !closeIcon) return;
+            const toggle = () => {
+                const isHidden = menu.classList.toggle('hidden');
+                btn.setAttribute('aria-expanded', String(!isHidden));
+                openIcon.classList.toggle('hidden', !isHidden);
+                closeIcon.classList.toggle('hidden', isHidden);
+            };
+
+            btn.addEventListener('click', toggle);
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!menu.classList.contains('hidden')) toggle();
+                });
+            });
+        }
+
+
+        // ================= AI CHATBOT LOGICA =================
+        // Local bilingual assistant: no network, API key or external service.
+        function getLocalFallbackAnswer(question, history = []) {
+            const english = document.documentElement.lang === 'en';
+            const link = 'https://www.werkspot.nl/send-request-to/let-me-bouw';
+            const mail = 'letmebouw@gmail.com';
+            const techMail = 'ryanvisionfilm@gmail.com';
+            const q = String(question || '').toLocaleLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9@.\s-]/g, ' ').replace(/\s+/g, ' ').trim();
+            const has = (...words) => words.some(w => q.includes(w));
+            const say = (nl, en) => english ? en : nl;
+            const contact = say(`Voor vragen: ${mail}.`, `For questions: ${mail}.`);
+            const book = say(`Vraag een afspraak of offerte aan via ${link}.`, `Request an appointment or quote at ${link}.`);
+            const serviceNames = serviceCategories.flatMap(c => c.items);
+            const groups = serviceCategories.map(c => c.title);
+            if (!q) return say('Stel gerust een vraag over een klus, prijs, afspraak of contact.', 'Ask about a service, price, appointment or contact details.');
+            // Prefer detailed, verified company explanations over generic FAQ matches.
+            if (/(?:\bdewalt\b|\bde walt\b|\bgereedschap\b|\btools\b|\btool brand\b)/.test(q))
+                return say('Bij Let me bouw wordt volgens de website ongeveer **75% van het gereedschap van DeWalt** gebruikt. De keuze voor professioneel gereedschap past bij een werkwijze waarin maatvast werken, controle en een nette afwerking centraal staan. Bij renovatie en montage zijn bijvoorbeeld nauwkeurig boren en schroeven, gecontroleerd zagen en een consistente afstelling belangrijk: kleine afwijkingen kunnen zichtbaar worden bij tegelwerk, kozijnen, kasten of sanitair. Goed gereedschap kan het werk ondersteunen, maar de kwaliteit van het resultaat hangt óók af van de voorbereiding, materiaalkeuze, vakkennis en controle tijdens de uitvoering. De vermelding van DeWalt is **geen sponsoring** en betekent niet dat elk stuk gereedschap van dat merk is.', 'According to the website, **around 75% of the tools used by Let me bouw are DeWalt**. Professional-grade tools support an approach focused on accurate measurements, controlled installation and a clean finish. Renovation and fitting jobs benefit from precise drilling and fastening, controlled cutting and consistent alignment: small errors can become visible in tiles, frames, cabinets or bathroom fixtures. Tools can support consistent work, but the outcome also depends on preparation, materials, workmanship and quality checks. The DeWalt mention is **not sponsored** and does not mean every tool is made by that brand.');
+            if (/(?:\boprichter\b|\beigenaar\b|\bfounder\b|\bowner\b|\bover ons\b|\babout us\b|\bwie zijn jullie\b|\bwho founded\b)/.test(q))
+                return say('**Over de oprichter van Let me bouw:** Op de website vertelt de oprichter dat hij ongeveer vijftien jaar geleden civiele techniek studeerde. Die technische achtergrond gebruikt hij om constructies en materialen beter te begrijpen en zorgvuldig te werken. Hij beschrijft **acht jaar praktijkervaring in het klusbedrijf**, met werkzaamheden aan onder meer woningen, badkamers en keukens. De geboorte van zijn dochter was voor hem het moment om volledig zelfstandig verder te gaan. Zijn uitgangspunt is persoonlijk vakmanschap: duidelijke afspraken, aandacht voor details, eerlijkheid en werken alsof het om zijn eigen huis gaat. De website vermeldt geen naam van de oprichter, dus die vul ik niet zelf in.', '**About the founder of Let me bouw:** On the website, the founder explains that he studied civil engineering about fifteen years ago. He applies that technical background to understanding structures and materials and working precisely. He describes **eight years of hands-on experience in the handyman and renovation trade**, including work on homes, bathrooms and kitchens. The birth of his daughter prompted him to become fully self-employed. His approach emphasizes personal craftsmanship, clear agreements, attention to detail, honesty and treating each project as if it were his own home. The website does not name the founder, so I will not invent a name.');
+            // 300 additional Dutch/English FAQ formulations across 30 subjects.
+            const expandedFaq = [{"id":"scope","nl":["doen jullie ook maatwerk","kunnen jullie een klus op maat doen","is een bijzondere klus mogelijk","helpen jullie met iets anders","kan ik een afwijkende klus aanvragen"],"en":["do you do custom jobs","can you do bespoke work","is an unusual job possible","can you help with something different","can I request a special project"],"answerNL":"Beschrijf je maatwerkklus via letmebouw@gmail.com. Alleen de gepubliceerde diensten zijn bevestigd.","answerEN":"Describe your custom project at letmebouw@gmail.com. Only the published services are confirmed."},{"id":"inspection","nl":["komen jullie eerst kijken","kan iemand de klus bekijken","doen jullie een opname","is een bezichtiging mogelijk","kunnen jullie ter plaatse beoordelen"],"en":["can you inspect the job first","do you offer a site visit","can someone assess the property","do you visit before quoting","can you check the work on site"],"answerNL":"Een voorinspectie is niet expliciet bevestigd. Vraag dit bij je aanvraag via Werkspot.","answerEN":"A preliminary site visit is not explicitly confirmed. Ask when submitting your request through Werkspot."},{"id":"measurement","nl":["moet ik zelf meten","welke maten zijn nodig","moet ik afmetingen doorgeven","helpen jullie met inmeten","hoe geef ik maten door"],"en":["should I measure first","what dimensions do you need","do I send measurements","can you measure the space","how do I provide dimensions"],"answerNL":"Stuur waar mogelijk breedte, hoogte en diepte, plus foto’s. Of inmeten op locatie mogelijk is, kun je navragen.","answerEN":"Include width, height and depth where possible, plus photos. Ask whether on-site measuring is available."},{"id":"materials","nl":["moet ik materiaal kopen","wie koopt de materialen","regelen jullie bouwmaterialen","kan ik zelf tegels leveren","mag ik mijn eigen materialen gebruiken"],"en":["who buys the materials","do you supply materials","can I provide my own tiles","should I buy supplies","can I use my own materials"],"answerNL":"De website vermeldt geen vaste afspraak over materiaallevering. Stem vooraf af wie wat bestelt.","answerEN":"The website does not specify who supplies materials. Agree who orders what before work starts."},{"id":"waste","nl":["ruimen jullie afval op","nemen jullie puin mee","kunnen jullie meubels afvoeren","hoe zit het met afval","kan bouwafval worden afgevoerd"],"en":["do you remove waste","can you take rubble away","do you dispose of furniture","what happens to debris","can you clear building waste"],"answerNL":"Puin of meubilair afvoeren staat in de dienstenlijst. Vraag of afvoer bij jouw opdracht inbegrepen is.","answerEN":"Debris or furniture removal is a listed service. Confirm whether disposal is included in your particular quote."},{"id":"clean","nl":["maken jullie schoon na de klus","wordt de ruimte netjes achtergelaten","ruimen jullie na afloop op","hoe schoon leveren jullie op","zit eindschoonmaak erbij"],"en":["do you clean after the job","will you leave the area tidy","is cleanup included","do you offer final cleaning","how clean is the handover"],"answerNL":"Let me bouw benadrukt netjes werk. Een afzonderlijke eindschoonmaak is niet gespecificeerd; spreek dit vooraf af.","answerEN":"Let me bouw emphasizes tidy workmanship. A separate deep clean is not specified; agree this in advance."},{"id":"timeline","nl":["hoe lang duurt een renovatie","hoeveel dagen duurt een badkamer","hoe lang duurt een klus","wat is de doorlooptijd","wanneer is het werk klaar"],"en":["how long does a renovation take","how many days for a bathroom","how long will the job take","what is the project duration","when will the work finish"],"answerNL":"De duur hangt af van omvang, materialen en omstandigheden. Vraag om een planning bij de offerte.","answerEN":"Duration depends on scope, materials and conditions. Ask for a schedule with the quote."},{"id":"changes","nl":["kan ik mijn opdracht aanpassen","wat als ik van gedachten verander","kan ik extra werk aanvragen","hoe regel ik meerwerk","kan ik de klus uitbreiden"],"en":["can I change my request","what if I change my mind","can I add extra work","how is additional work handled","can I expand the job"],"answerNL":"Bespreek wijzigingen en meerwerk vooraf en laat prijs en planning bevestigen.","answerEN":"Discuss changes and extra work before they start and have the price and timing confirmed."},{"id":"cancel","nl":["hoe annuleer ik een afspraak","kan ik een boeking afzeggen","wat zijn annuleringskosten","kan ik mijn aanvraag intrekken","ik wil mijn afspraak verzetten"],"en":["how do I cancel an appointment","can I cancel my booking","are there cancellation fees","can I withdraw my request","can I reschedule my appointment"],"answerNL":"Annuleringsvoorwaarden staan niet op de site. Neem contact op via het kanaal waarmee je hebt geboekt, bijvoorbeeld Werkspot.","answerEN":"Cancellation terms are not listed. Contact the channel used to book, such as Werkspot."},{"id":"deposit","nl":["moet ik vooraf betalen","vragen jullie aanbetaling","is er een voorschot","hoe werkt de betaling","wanneer ontvang ik een factuur"],"en":["do I pay upfront","is a deposit required","do you ask for advance payment","how does payment work","when do I get an invoice"],"answerNL":"Aanbetaling, betaaltermijnen en facturatie zijn niet gepubliceerd. Vraag dit vóór akkoord op de offerte.","answerEN":"Deposits, payment terms and invoicing are not published. Confirm these before accepting a quote."},{"id":"quote","nl":["is een offerte gratis","is een prijsopgave vrijblijvend","kost een offerte geld","hoe vraag ik een prijsindicatie","kan ik een schriftelijke offerte krijgen"],"en":["is a quote free","are estimates no obligation","does a quote cost money","how do I request an estimate","can I get a written quote"],"answerNL":"Er staan geen vaste offertevoorwaarden op de website. Vraag via Werkspot een prijsopgave en bevestig eventuele kosten vooraf.","answerEN":"No fixed quotation terms are listed. Request a quote via Werkspot and confirm any charges first."},{"id":"photos","nl":["hoe stuur ik fotos","mag ik afbeeldingen meesturen","kan ik foto s van de klus delen","welke fotos zijn handig","kan ik een video sturen"],"en":["how can I send photos","can I attach pictures","can I share job photos","what photos are useful","can I send a video"],"answerNL":"Foto’s van de hele ruimte en details helpen bij de beoordeling. Voeg ze toe aan je Werkspot-aanvraag als dat mogelijk is.","answerEN":"Photos of the full area and close-up details help with assessment. Attach them to your Werkspot request if possible."},{"id":"access","nl":["moet ik thuis zijn","moet er iemand aanwezig zijn","hoe regelen we toegang","moet ik een sleutel geven","wat moet ik voorbereiden voor bezoek"],"en":["do I need to be home","must someone be present","how do we arrange access","should I leave a key","how should I prepare for a visit"],"answerNL":"Spreek toegang en aanwezigheid vooraf rechtstreeks af. Deel geen sleutels of toegangscodes in de chatbot.","answerEN":"Arrange access and attendance directly in advance. Do not share keys or access codes in the chatbot."},{"id":"pets","nl":["mag mijn hond thuis blijven","wat doe ik met huisdieren","kunnen jullie werken met een kat","moet ik dieren weghalen","zijn huisdieren een probleem"],"en":["can my dog stay home","what about pets","can you work around a cat","should I move my animals","are pets a problem"],"answerNL":"Zorg voor een veilige, afgesloten plek voor huisdieren tijdens het werk en bespreek dit vooraf.","answerEN":"Keep pets safely separated from the work area and discuss this before the visit."},{"id":"noise","nl":["maakt verbouwen veel lawaai","hoeveel overlast geeft het werk","moet ik buren waarschuwen","is de klus stoffig","hoe beperk ik stof"],"en":["is renovation noisy","how disruptive is the work","should I warn neighbors","will it be dusty","how can dust be reduced"],"answerNL":"Geluid en stof verschillen per klus. Vraag vooraf naar afscherming, werktijden en verwachte overlast.","answerEN":"Noise and dust vary by job. Ask in advance about protection, work hours and expected disruption."},{"id":"bathroom","nl":["kan ik mijn badkamer laten vernieuwen","plaatsen jullie een douchecabine","kunnen jullie een bad vervangen","renoveren jullie een kleine badkamer","kunnen jullie badkamertegels aanpakken"],"en":["can you update my bathroom","do you fit shower enclosures","can you replace a bathtub","do you renovate small bathrooms","can you work on bathroom tiles"],"answerNL":"Badkamer plaatsen of renoveren en douche- of badreparatie staan in de dienstenlijst. Bespreek de precieze werkzaamheden via Werkspot.","answerEN":"Bathroom installation or renovation and shower or bath repairs are listed. Discuss the exact scope via Werkspot."},{"id":"kitchen","nl":["kunnen jullie een keuken monteren","plaatsen jullie keukenkastjes","repareren jullie keukendeurtjes","kunnen jullie een afzuigkap vervangen","doen jullie keuken demontage"],"en":["can you assemble a kitchen","do you install kitchen cabinets","can you repair cupboard doors","can you replace an extractor hood","do you remove old kitchens"],"answerNL":"Keuken (de)monteren, keukenkastjes repareren en afzuigkappen vervangen zijn vermelde diensten.","answerEN":"Kitchen installation or removal, cabinet repair and extractor hood replacement are listed services."},{"id":"roof","nl":["repareren jullie dakramen","kunnen jullie een dakgoot vervangen","plaatsen jullie een lichtkoepel","doen jullie regenpijpen","kunnen jullie een dakkapel repareren"],"en":["can you repair roof windows","do you replace gutters","can you install skylights","do you fit downpipes","can you repair a dormer"],"answerNL":"Dakramen, lichtkoepels, dakgoten, regenpijpen en dakkapelreparaties staan op de dienstenlijst.","answerEN":"Roof windows, skylights, gutters, downpipes and dormer repairs are listed services."},{"id":"doors","nl":["plaatsen jullie binnendeuren","repareren jullie buitendeuren","kan een nieuw slot worden geplaatst","kunnen jullie een kattenluik monteren","doen jullie garagedeuren"],"en":["do you fit internal doors","can you repair external doors","can you install a new lock","do you fit cat flaps","can you replace garage doors"],"answerNL":"Deuren, sloten, garagedeuren en kattenluikjes staan in de dienstenlijst.","answerEN":"Doors, locks, garage doors and cat flaps are included in the service list."},{"id":"windows","nl":["vervangen jullie raamkozijnen","kunnen jullie glas zetten","repareren jullie kozijnen","plaatsen jullie horren","kunnen jullie luiken herstellen"],"en":["do you replace window frames","can you install glass","do you repair frames","do you fit insect screens","can you repair shutters"],"answerNL":"Kozijnen, glas, horren en luiken staan op de dienstenlijst.","answerEN":"Window frames, glazing, insect screens and shutters are listed services."},{"id":"insulation","nl":["doen jullie warmte isolatie","kunnen jullie geluid isoleren","plaatsen jullie brandwerende isolatie","kunnen jullie waterdicht isoleren","helpen jullie met tocht"],"en":["do you install thermal insulation","can you soundproof a room","do you fit fire resistant insulation","can you waterproof an area","can you help with draughts"],"answerNL":"Warmte-, geluids-, waterdichte en brandwerende isolatie staan vermeld. Vraag welke oplossing geschikt is voor jouw situatie.","answerEN":"Thermal, sound, waterproof and fire-resistant insulation are listed. Ask which solution suits your property."},{"id":"moisture","nl":["kunnen jullie optrekkend vocht bestrijden","helpen jullie bij doorslaand vocht","wat doen jullie bij vochtige muren","kunnen jullie vochtproblemen aanpakken","kan ik hulp krijgen met een natte muur"],"en":["can you treat rising damp","do you handle penetrating damp","what about damp walls","can you fix moisture problems","can you help with a wet wall"],"answerNL":"Opstijgend en doorslaand vocht bestrijden is een vermelde dienst. De oorzaak moet eerst worden vastgesteld.","answerEN":"Rising and penetrating damp treatment is listed. The cause should be identified before choosing a solution."},{"id":"garden","nl":["plaatsen jullie schuttingen","kunnen jullie een hek maken","leggen jullie vlonders","kunnen jullie een carport bouwen","doen jullie buitenklussen"],"en":["do you install fences","can you put up a gate","do you build decking","can you install a carport","do you do outdoor jobs"],"answerNL":"Schuttingen, hekken, vlonders en carports staan in de dienstenlijst.","answerEN":"Fences, gates, decking and carports are listed services."},{"id":"small","nl":["hangen jullie gordijnrails op","kunnen jullie een schilderij ophangen","doen jullie kleine klusjes","kunnen jullie plinten monteren","kunnen jullie iets kitten"],"en":["do you hang curtain rails","can you hang a painting","do you do small odd jobs","can you fit skirting boards","do you apply sealant"],"answerNL":"Kleine klussen, gordijnrails, ophangwerk, plinten en kitten staan in de dienstenlijst.","answerEN":"Small repairs, curtain rails, hanging objects, skirting boards and sealant work are listed."},{"id":"moving","nl":["kunnen jullie een piano vervoeren","verplaatsen jullie meubels","helpen jullie met een interne verhuizing","kan een voertuig vervoerd worden","kunnen jullie spullen afvoeren"],"en":["can you transport a piano","do you move furniture","can you move items within a building","do you transport vehicles","can you remove unwanted items"],"answerNL":"Transport van piano’s, meubels en voertuigen, interne verhuizingen en afvoer staan vermeld. Bevestig mogelijkheden per opdracht.","answerEN":"Transport of pianos, furniture and vehicles, internal moves and removal are listed. Confirm availability for your job."},{"id":"stairs","nl":["repareren jullie een trap","kan mijn trap onderhouden worden","kunnen jullie een beschadigde trede herstellen","helpen jullie met traprenovatie","kunnen jullie een trap nakijken"],"en":["do you repair stairs","can you maintain my staircase","can you fix a damaged step","do you renovate stairs","can you inspect a staircase"],"answerNL":"Trap repareren of onderhouden is een vermelde dienst. Bespreek het type schade vooraf.","answerEN":"Stair repair or maintenance is listed. Describe the type of damage before booking."},{"id":"fireplace","nl":["kunnen jullie mijn openhaard repareren","doen jullie onderhoud aan haarden","kan een haard worden nagekeken","repareren jullie een schouw","helpen jullie bij openhaardproblemen"],"en":["can you repair my fireplace","do you maintain fireplaces","can you check a fireplace","do you repair fireplace surrounds","can you help with fireplace problems"],"answerNL":"Openhaard repareren of onderhouden staat in de lijst. Veiligheidsinspecties of certificeringen zijn niet bevestigd.","answerEN":"Fireplace repair or maintenance is listed. Safety inspections or certifications are not confirmed."},{"id":"paint","nl":["kunnen jullie kozijnen lakken","vernissen jullie meubels","doen jullie lakwerk","kunnen jullie hout afwerken","kan een meubel opnieuw gelakt worden"],"en":["do you lacquer window frames","can you varnish furniture","do you offer lacquering","can you finish wood","can you refinish furniture"],"answerNL":"Vernissen of lakken van kozijnen en meubels staat op de dienstenlijst.","answerEN":"Varnishing or lacquering frames and furniture is listed."},{"id":"quality","nl":["hoe bewaken jullie kwaliteit","werken jullie netjes","wie is mijn aanspreekpunt","waarom let me bouw kiezen","wat maakt jullie anders"],"en":["how do you ensure quality","do you work neatly","who is my point of contact","why choose let me bouw","what makes you different"],"answerNL":"Let me bouw benadrukt technisch inzicht, aandacht voor detail, duidelijke afspraken en één aanspreekpunt.","answerEN":"Let me bouw emphasizes technical insight, attention to detail, clear agreements and one point of contact."},{"id":"safety","nl":["werken jullie veilig","wat als er asbest is","heb ik een vergunning nodig","moet ik een constructeur inschakelen","kan een draagmuur weg"],"en":["do you work safely","what if there is asbestos","do I need a permit","should I hire a structural engineer","can a load bearing wall go"],"answerNL":"Voor asbest, constructieve ingrepen en vergunningen is een bevoegde specialist of gemeentecheck nodig. Laat dit eerst beoordelen.","answerEN":"For asbestos, structural changes and permits, seek qualified assessment or a local-authority check first."},{"id":"extra-scope","nl":["Hoi, doen jullie ook maatwerk","Hoi, kunnen jullie een klus op maat doen","Hoi, is een bijzondere klus mogelijk","Hoi, helpen jullie met iets anders","Hoi, kan ik een afwijkende klus aanvragen","doen jullie ook maatwerk, alvast bedankt","kunnen jullie een klus op maat doen, alvast bedankt","is een bijzondere klus mogelijk, alvast bedankt","helpen jullie met iets anders, alvast bedankt","kan ik een afwijkende klus aanvragen, alvast bedankt"],"en":["Hello, do you do custom jobs","Hello, can you do bespoke work","Hello, is an unusual job possible","Hello, can you help with something different","Hello, can I request a special project","do you do custom jobs, thanks in advance","can you do bespoke work, thanks in advance","is an unusual job possible, thanks in advance","can you help with something different, thanks in advance","can I request a special project, thanks in advance"],"answerNL":"Beschrijf je maatwerkklus via letmebouw@gmail.com. Alleen de gepubliceerde diensten zijn bevestigd.","answerEN":"Describe your custom project at letmebouw@gmail.com. Only the published services are confirmed."},{"id":"extra-inspection","nl":["Hoi, komen jullie eerst kijken","Hoi, kan iemand de klus bekijken","Hoi, doen jullie een opname","Hoi, is een bezichtiging mogelijk","Hoi, kunnen jullie ter plaatse beoordelen","komen jullie eerst kijken, alvast bedankt","kan iemand de klus bekijken, alvast bedankt","doen jullie een opname, alvast bedankt","is een bezichtiging mogelijk, alvast bedankt","kunnen jullie ter plaatse beoordelen, alvast bedankt"],"en":["Hello, can you inspect the job first","Hello, do you offer a site visit","Hello, can someone assess the property","Hello, do you visit before quoting","Hello, can you check the work on site","can you inspect the job first, thanks in advance","do you offer a site visit, thanks in advance","can someone assess the property, thanks in advance","do you visit before quoting, thanks in advance","can you check the work on site, thanks in advance"],"answerNL":"Een voorinspectie is niet expliciet bevestigd. Vraag dit bij je aanvraag via Werkspot.","answerEN":"A preliminary site visit is not explicitly confirmed. Ask when submitting your request through Werkspot."},{"id":"extra-measurement","nl":["Hoi, moet ik zelf meten","Hoi, welke maten zijn nodig","Hoi, moet ik afmetingen doorgeven","Hoi, helpen jullie met inmeten","Hoi, hoe geef ik maten door","moet ik zelf meten, alvast bedankt","welke maten zijn nodig, alvast bedankt","moet ik afmetingen doorgeven, alvast bedankt","helpen jullie met inmeten, alvast bedankt","hoe geef ik maten door, alvast bedankt"],"en":["Hello, should I measure first","Hello, what dimensions do you need","Hello, do I send measurements","Hello, can you measure the space","Hello, how do I provide dimensions","should I measure first, thanks in advance","what dimensions do you need, thanks in advance","do I send measurements, thanks in advance","can you measure the space, thanks in advance","how do I provide dimensions, thanks in advance"],"answerNL":"Stuur waar mogelijk breedte, hoogte en diepte, plus foto’s. Of inmeten op locatie mogelijk is, kun je navragen.","answerEN":"Include width, height and depth where possible, plus photos. Ask whether on-site measuring is available."},{"id":"extra-materials","nl":["Hoi, moet ik materiaal kopen","Hoi, wie koopt de materialen","Hoi, regelen jullie bouwmaterialen","Hoi, kan ik zelf tegels leveren","Hoi, mag ik mijn eigen materialen gebruiken","moet ik materiaal kopen, alvast bedankt","wie koopt de materialen, alvast bedankt","regelen jullie bouwmaterialen, alvast bedankt","kan ik zelf tegels leveren, alvast bedankt","mag ik mijn eigen materialen gebruiken, alvast bedankt"],"en":["Hello, who buys the materials","Hello, do you supply materials","Hello, can I provide my own tiles","Hello, should I buy supplies","Hello, can I use my own materials","who buys the materials, thanks in advance","do you supply materials, thanks in advance","can I provide my own tiles, thanks in advance","should I buy supplies, thanks in advance","can I use my own materials, thanks in advance"],"answerNL":"De website vermeldt geen vaste afspraak over materiaallevering. Stem vooraf af wie wat bestelt.","answerEN":"The website does not specify who supplies materials. Agree who orders what before work starts."},{"id":"extra-waste","nl":["Hoi, ruimen jullie afval op","Hoi, nemen jullie puin mee","Hoi, kunnen jullie meubels afvoeren","Hoi, hoe zit het met afval","Hoi, kan bouwafval worden afgevoerd","ruimen jullie afval op, alvast bedankt","nemen jullie puin mee, alvast bedankt","kunnen jullie meubels afvoeren, alvast bedankt","hoe zit het met afval, alvast bedankt","kan bouwafval worden afgevoerd, alvast bedankt"],"en":["Hello, do you remove waste","Hello, can you take rubble away","Hello, do you dispose of furniture","Hello, what happens to debris","Hello, can you clear building waste","do you remove waste, thanks in advance","can you take rubble away, thanks in advance","do you dispose of furniture, thanks in advance","what happens to debris, thanks in advance","can you clear building waste, thanks in advance"],"answerNL":"Puin of meubilair afvoeren staat in de dienstenlijst. Vraag of afvoer bij jouw opdracht inbegrepen is.","answerEN":"Debris or furniture removal is a listed service. Confirm whether disposal is included in your particular quote."},{"id":"extra-clean","nl":["Hoi, maken jullie schoon na de klus","Hoi, wordt de ruimte netjes achtergelaten","Hoi, ruimen jullie na afloop op","Hoi, hoe schoon leveren jullie op","Hoi, zit eindschoonmaak erbij","maken jullie schoon na de klus, alvast bedankt","wordt de ruimte netjes achtergelaten, alvast bedankt","ruimen jullie na afloop op, alvast bedankt","hoe schoon leveren jullie op, alvast bedankt","zit eindschoonmaak erbij, alvast bedankt"],"en":["Hello, do you clean after the job","Hello, will you leave the area tidy","Hello, is cleanup included","Hello, do you offer final cleaning","Hello, how clean is the handover","do you clean after the job, thanks in advance","will you leave the area tidy, thanks in advance","is cleanup included, thanks in advance","do you offer final cleaning, thanks in advance","how clean is the handover, thanks in advance"],"answerNL":"Let me bouw benadrukt netjes werk. Een afzonderlijke eindschoonmaak is niet gespecificeerd; spreek dit vooraf af.","answerEN":"Let me bouw emphasizes tidy workmanship. A separate deep clean is not specified; agree this in advance."},{"id":"extra-timeline","nl":["Hoi, hoe lang duurt een renovatie","Hoi, hoeveel dagen duurt een badkamer","Hoi, hoe lang duurt een klus","Hoi, wat is de doorlooptijd","Hoi, wanneer is het werk klaar","hoe lang duurt een renovatie, alvast bedankt","hoeveel dagen duurt een badkamer, alvast bedankt","hoe lang duurt een klus, alvast bedankt","wat is de doorlooptijd, alvast bedankt","wanneer is het werk klaar, alvast bedankt"],"en":["Hello, how long does a renovation take","Hello, how many days for a bathroom","Hello, how long will the job take","Hello, what is the project duration","Hello, when will the work finish","how long does a renovation take, thanks in advance","how many days for a bathroom, thanks in advance","how long will the job take, thanks in advance","what is the project duration, thanks in advance","when will the work finish, thanks in advance"],"answerNL":"De duur hangt af van omvang, materialen en omstandigheden. Vraag om een planning bij de offerte.","answerEN":"Duration depends on scope, materials and conditions. Ask for a schedule with the quote."},{"id":"extra-changes","nl":["Hoi, kan ik mijn opdracht aanpassen","Hoi, wat als ik van gedachten verander","Hoi, kan ik extra werk aanvragen","Hoi, hoe regel ik meerwerk","Hoi, kan ik de klus uitbreiden","kan ik mijn opdracht aanpassen, alvast bedankt","wat als ik van gedachten verander, alvast bedankt","kan ik extra werk aanvragen, alvast bedankt","hoe regel ik meerwerk, alvast bedankt","kan ik de klus uitbreiden, alvast bedankt"],"en":["Hello, can I change my request","Hello, what if I change my mind","Hello, can I add extra work","Hello, how is additional work handled","Hello, can I expand the job","can I change my request, thanks in advance","what if I change my mind, thanks in advance","can I add extra work, thanks in advance","how is additional work handled, thanks in advance","can I expand the job, thanks in advance"],"answerNL":"Bespreek wijzigingen en meerwerk vooraf en laat prijs en planning bevestigen.","answerEN":"Discuss changes and extra work before they start and have the price and timing confirmed."},{"id":"extra-cancel","nl":["Hoi, hoe annuleer ik een afspraak","Hoi, kan ik een boeking afzeggen","Hoi, wat zijn annuleringskosten","Hoi, kan ik mijn aanvraag intrekken","Hoi, ik wil mijn afspraak verzetten","hoe annuleer ik een afspraak, alvast bedankt","kan ik een boeking afzeggen, alvast bedankt","wat zijn annuleringskosten, alvast bedankt","kan ik mijn aanvraag intrekken, alvast bedankt","ik wil mijn afspraak verzetten, alvast bedankt"],"en":["Hello, how do I cancel an appointment","Hello, can I cancel my booking","Hello, are there cancellation fees","Hello, can I withdraw my request","Hello, can I reschedule my appointment","how do I cancel an appointment, thanks in advance","can I cancel my booking, thanks in advance","are there cancellation fees, thanks in advance","can I withdraw my request, thanks in advance","can I reschedule my appointment, thanks in advance"],"answerNL":"Annuleringsvoorwaarden staan niet op de site. Neem contact op via het kanaal waarmee je hebt geboekt, bijvoorbeeld Werkspot.","answerEN":"Cancellation terms are not listed. Contact the channel used to book, such as Werkspot."},{"id":"extra-deposit","nl":["Hoi, moet ik vooraf betalen","Hoi, vragen jullie aanbetaling","Hoi, is er een voorschot","Hoi, hoe werkt de betaling","Hoi, wanneer ontvang ik een factuur","moet ik vooraf betalen, alvast bedankt","vragen jullie aanbetaling, alvast bedankt","is er een voorschot, alvast bedankt","hoe werkt de betaling, alvast bedankt","wanneer ontvang ik een factuur, alvast bedankt"],"en":["Hello, do I pay upfront","Hello, is a deposit required","Hello, do you ask for advance payment","Hello, how does payment work","Hello, when do I get an invoice","do I pay upfront, thanks in advance","is a deposit required, thanks in advance","do you ask for advance payment, thanks in advance","how does payment work, thanks in advance","when do I get an invoice, thanks in advance"],"answerNL":"Aanbetaling, betaaltermijnen en facturatie zijn niet gepubliceerd. Vraag dit vóór akkoord op de offerte.","answerEN":"Deposits, payment terms and invoicing are not published. Confirm these before accepting a quote."},{"id":"extra-quote","nl":["Hoi, is een offerte gratis","Hoi, is een prijsopgave vrijblijvend","Hoi, kost een offerte geld","Hoi, hoe vraag ik een prijsindicatie","Hoi, kan ik een schriftelijke offerte krijgen","is een offerte gratis, alvast bedankt","is een prijsopgave vrijblijvend, alvast bedankt","kost een offerte geld, alvast bedankt","hoe vraag ik een prijsindicatie, alvast bedankt","kan ik een schriftelijke offerte krijgen, alvast bedankt"],"en":["Hello, is a quote free","Hello, are estimates no obligation","Hello, does a quote cost money","Hello, how do I request an estimate","Hello, can I get a written quote","is a quote free, thanks in advance","are estimates no obligation, thanks in advance","does a quote cost money, thanks in advance","how do I request an estimate, thanks in advance","can I get a written quote, thanks in advance"],"answerNL":"Er staan geen vaste offertevoorwaarden op de website. Vraag via Werkspot een prijsopgave en bevestig eventuele kosten vooraf.","answerEN":"No fixed quotation terms are listed. Request a quote via Werkspot and confirm any charges first."},{"id":"extra-photos","nl":["Hoi, hoe stuur ik fotos","Hoi, mag ik afbeeldingen meesturen","Hoi, kan ik foto s van de klus delen","Hoi, welke fotos zijn handig","Hoi, kan ik een video sturen","hoe stuur ik fotos, alvast bedankt","mag ik afbeeldingen meesturen, alvast bedankt","kan ik foto s van de klus delen, alvast bedankt","welke fotos zijn handig, alvast bedankt","kan ik een video sturen, alvast bedankt"],"en":["Hello, how can I send photos","Hello, can I attach pictures","Hello, can I share job photos","Hello, what photos are useful","Hello, can I send a video","how can I send photos, thanks in advance","can I attach pictures, thanks in advance","can I share job photos, thanks in advance","what photos are useful, thanks in advance","can I send a video, thanks in advance"],"answerNL":"Foto’s van de hele ruimte en details helpen bij de beoordeling. Voeg ze toe aan je Werkspot-aanvraag als dat mogelijk is.","answerEN":"Photos of the full area and close-up details help with assessment. Attach them to your Werkspot request if possible."},{"id":"extra-access","nl":["Hoi, moet ik thuis zijn","Hoi, moet er iemand aanwezig zijn","Hoi, hoe regelen we toegang","Hoi, moet ik een sleutel geven","Hoi, wat moet ik voorbereiden voor bezoek","moet ik thuis zijn, alvast bedankt","moet er iemand aanwezig zijn, alvast bedankt","hoe regelen we toegang, alvast bedankt","moet ik een sleutel geven, alvast bedankt","wat moet ik voorbereiden voor bezoek, alvast bedankt"],"en":["Hello, do I need to be home","Hello, must someone be present","Hello, how do we arrange access","Hello, should I leave a key","Hello, how should I prepare for a visit","do I need to be home, thanks in advance","must someone be present, thanks in advance","how do we arrange access, thanks in advance","should I leave a key, thanks in advance","how should I prepare for a visit, thanks in advance"],"answerNL":"Spreek toegang en aanwezigheid vooraf rechtstreeks af. Deel geen sleutels of toegangscodes in de chatbot.","answerEN":"Arrange access and attendance directly in advance. Do not share keys or access codes in the chatbot."},{"id":"extra-pets","nl":["Hoi, mag mijn hond thuis blijven","Hoi, wat doe ik met huisdieren","Hoi, kunnen jullie werken met een kat","Hoi, moet ik dieren weghalen","Hoi, zijn huisdieren een probleem","mag mijn hond thuis blijven, alvast bedankt","wat doe ik met huisdieren, alvast bedankt","kunnen jullie werken met een kat, alvast bedankt","moet ik dieren weghalen, alvast bedankt","zijn huisdieren een probleem, alvast bedankt"],"en":["Hello, can my dog stay home","Hello, what about pets","Hello, can you work around a cat","Hello, should I move my animals","Hello, are pets a problem","can my dog stay home, thanks in advance","what about pets, thanks in advance","can you work around a cat, thanks in advance","should I move my animals, thanks in advance","are pets a problem, thanks in advance"],"answerNL":"Zorg voor een veilige, afgesloten plek voor huisdieren tijdens het werk en bespreek dit vooraf.","answerEN":"Keep pets safely separated from the work area and discuss this before the visit."},{"id":"extra-noise","nl":["Hoi, maakt verbouwen veel lawaai","Hoi, hoeveel overlast geeft het werk","Hoi, moet ik buren waarschuwen","Hoi, is de klus stoffig","Hoi, hoe beperk ik stof","maakt verbouwen veel lawaai, alvast bedankt","hoeveel overlast geeft het werk, alvast bedankt","moet ik buren waarschuwen, alvast bedankt","is de klus stoffig, alvast bedankt","hoe beperk ik stof, alvast bedankt"],"en":["Hello, is renovation noisy","Hello, how disruptive is the work","Hello, should I warn neighbors","Hello, will it be dusty","Hello, how can dust be reduced","is renovation noisy, thanks in advance","how disruptive is the work, thanks in advance","should I warn neighbors, thanks in advance","will it be dusty, thanks in advance","how can dust be reduced, thanks in advance"],"answerNL":"Geluid en stof verschillen per klus. Vraag vooraf naar afscherming, werktijden en verwachte overlast.","answerEN":"Noise and dust vary by job. Ask in advance about protection, work hours and expected disruption."},{"id":"extra-bathroom","nl":["Hoi, kan ik mijn badkamer laten vernieuwen","Hoi, plaatsen jullie een douchecabine","Hoi, kunnen jullie een bad vervangen","Hoi, renoveren jullie een kleine badkamer","Hoi, kunnen jullie badkamertegels aanpakken","kan ik mijn badkamer laten vernieuwen, alvast bedankt","plaatsen jullie een douchecabine, alvast bedankt","kunnen jullie een bad vervangen, alvast bedankt","renoveren jullie een kleine badkamer, alvast bedankt","kunnen jullie badkamertegels aanpakken, alvast bedankt"],"en":["Hello, can you update my bathroom","Hello, do you fit shower enclosures","Hello, can you replace a bathtub","Hello, do you renovate small bathrooms","Hello, can you work on bathroom tiles","can you update my bathroom, thanks in advance","do you fit shower enclosures, thanks in advance","can you replace a bathtub, thanks in advance","do you renovate small bathrooms, thanks in advance","can you work on bathroom tiles, thanks in advance"],"answerNL":"Badkamer plaatsen of renoveren en douche- of badreparatie staan in de dienstenlijst. Bespreek de precieze werkzaamheden via Werkspot.","answerEN":"Bathroom installation or renovation and shower or bath repairs are listed. Discuss the exact scope via Werkspot."},{"id":"extra-kitchen","nl":["Hoi, kunnen jullie een keuken monteren","Hoi, plaatsen jullie keukenkastjes","Hoi, repareren jullie keukendeurtjes","Hoi, kunnen jullie een afzuigkap vervangen","Hoi, doen jullie keuken demontage","kunnen jullie een keuken monteren, alvast bedankt","plaatsen jullie keukenkastjes, alvast bedankt","repareren jullie keukendeurtjes, alvast bedankt","kunnen jullie een afzuigkap vervangen, alvast bedankt","doen jullie keuken demontage, alvast bedankt"],"en":["Hello, can you assemble a kitchen","Hello, do you install kitchen cabinets","Hello, can you repair cupboard doors","Hello, can you replace an extractor hood","Hello, do you remove old kitchens","can you assemble a kitchen, thanks in advance","do you install kitchen cabinets, thanks in advance","can you repair cupboard doors, thanks in advance","can you replace an extractor hood, thanks in advance","do you remove old kitchens, thanks in advance"],"answerNL":"Keuken (de)monteren, keukenkastjes repareren en afzuigkappen vervangen zijn vermelde diensten.","answerEN":"Kitchen installation or removal, cabinet repair and extractor hood replacement are listed services."},{"id":"extra-roof","nl":["Hoi, repareren jullie dakramen","Hoi, kunnen jullie een dakgoot vervangen","Hoi, plaatsen jullie een lichtkoepel","Hoi, doen jullie regenpijpen","Hoi, kunnen jullie een dakkapel repareren","repareren jullie dakramen, alvast bedankt","kunnen jullie een dakgoot vervangen, alvast bedankt","plaatsen jullie een lichtkoepel, alvast bedankt","doen jullie regenpijpen, alvast bedankt","kunnen jullie een dakkapel repareren, alvast bedankt"],"en":["Hello, can you repair roof windows","Hello, do you replace gutters","Hello, can you install skylights","Hello, do you fit downpipes","Hello, can you repair a dormer","can you repair roof windows, thanks in advance","do you replace gutters, thanks in advance","can you install skylights, thanks in advance","do you fit downpipes, thanks in advance","can you repair a dormer, thanks in advance"],"answerNL":"Dakramen, lichtkoepels, dakgoten, regenpijpen en dakkapelreparaties staan op de dienstenlijst.","answerEN":"Roof windows, skylights, gutters, downpipes and dormer repairs are listed services."},{"id":"extra-doors","nl":["Hoi, plaatsen jullie binnendeuren","Hoi, repareren jullie buitendeuren","Hoi, kan een nieuw slot worden geplaatst","Hoi, kunnen jullie een kattenluik monteren","Hoi, doen jullie garagedeuren","plaatsen jullie binnendeuren, alvast bedankt","repareren jullie buitendeuren, alvast bedankt","kan een nieuw slot worden geplaatst, alvast bedankt","kunnen jullie een kattenluik monteren, alvast bedankt","doen jullie garagedeuren, alvast bedankt"],"en":["Hello, do you fit internal doors","Hello, can you repair external doors","Hello, can you install a new lock","Hello, do you fit cat flaps","Hello, can you replace garage doors","do you fit internal doors, thanks in advance","can you repair external doors, thanks in advance","can you install a new lock, thanks in advance","do you fit cat flaps, thanks in advance","can you replace garage doors, thanks in advance"],"answerNL":"Deuren, sloten, garagedeuren en kattenluikjes staan in de dienstenlijst.","answerEN":"Doors, locks, garage doors and cat flaps are included in the service list."},{"id":"extra-windows","nl":["Hoi, vervangen jullie raamkozijnen","Hoi, kunnen jullie glas zetten","Hoi, repareren jullie kozijnen","Hoi, plaatsen jullie horren","Hoi, kunnen jullie luiken herstellen","vervangen jullie raamkozijnen, alvast bedankt","kunnen jullie glas zetten, alvast bedankt","repareren jullie kozijnen, alvast bedankt","plaatsen jullie horren, alvast bedankt","kunnen jullie luiken herstellen, alvast bedankt"],"en":["Hello, do you replace window frames","Hello, can you install glass","Hello, do you repair frames","Hello, do you fit insect screens","Hello, can you repair shutters","do you replace window frames, thanks in advance","can you install glass, thanks in advance","do you repair frames, thanks in advance","do you fit insect screens, thanks in advance","can you repair shutters, thanks in advance"],"answerNL":"Kozijnen, glas, horren en luiken staan op de dienstenlijst.","answerEN":"Window frames, glazing, insect screens and shutters are listed services."},{"id":"extra-insulation","nl":["Hoi, doen jullie warmte isolatie","Hoi, kunnen jullie geluid isoleren","Hoi, plaatsen jullie brandwerende isolatie","Hoi, kunnen jullie waterdicht isoleren","Hoi, helpen jullie met tocht","doen jullie warmte isolatie, alvast bedankt","kunnen jullie geluid isoleren, alvast bedankt","plaatsen jullie brandwerende isolatie, alvast bedankt","kunnen jullie waterdicht isoleren, alvast bedankt","helpen jullie met tocht, alvast bedankt"],"en":["Hello, do you install thermal insulation","Hello, can you soundproof a room","Hello, do you fit fire resistant insulation","Hello, can you waterproof an area","Hello, can you help with draughts","do you install thermal insulation, thanks in advance","can you soundproof a room, thanks in advance","do you fit fire resistant insulation, thanks in advance","can you waterproof an area, thanks in advance","can you help with draughts, thanks in advance"],"answerNL":"Warmte-, geluids-, waterdichte en brandwerende isolatie staan vermeld. Vraag welke oplossing geschikt is voor jouw situatie.","answerEN":"Thermal, sound, waterproof and fire-resistant insulation are listed. Ask which solution suits your property."},{"id":"extra-moisture","nl":["Hoi, kunnen jullie optrekkend vocht bestrijden","Hoi, helpen jullie bij doorslaand vocht","Hoi, wat doen jullie bij vochtige muren","Hoi, kunnen jullie vochtproblemen aanpakken","Hoi, kan ik hulp krijgen met een natte muur","kunnen jullie optrekkend vocht bestrijden, alvast bedankt","helpen jullie bij doorslaand vocht, alvast bedankt","wat doen jullie bij vochtige muren, alvast bedankt","kunnen jullie vochtproblemen aanpakken, alvast bedankt","kan ik hulp krijgen met een natte muur, alvast bedankt"],"en":["Hello, can you treat rising damp","Hello, do you handle penetrating damp","Hello, what about damp walls","Hello, can you fix moisture problems","Hello, can you help with a wet wall","can you treat rising damp, thanks in advance","do you handle penetrating damp, thanks in advance","what about damp walls, thanks in advance","can you fix moisture problems, thanks in advance","can you help with a wet wall, thanks in advance"],"answerNL":"Opstijgend en doorslaand vocht bestrijden is een vermelde dienst. De oorzaak moet eerst worden vastgesteld.","answerEN":"Rising and penetrating damp treatment is listed. The cause should be identified before choosing a solution."},{"id":"extra-garden","nl":["Hoi, plaatsen jullie schuttingen","Hoi, kunnen jullie een hek maken","Hoi, leggen jullie vlonders","Hoi, kunnen jullie een carport bouwen","Hoi, doen jullie buitenklussen","plaatsen jullie schuttingen, alvast bedankt","kunnen jullie een hek maken, alvast bedankt","leggen jullie vlonders, alvast bedankt","kunnen jullie een carport bouwen, alvast bedankt","doen jullie buitenklussen, alvast bedankt"],"en":["Hello, do you install fences","Hello, can you put up a gate","Hello, do you build decking","Hello, can you install a carport","Hello, do you do outdoor jobs","do you install fences, thanks in advance","can you put up a gate, thanks in advance","do you build decking, thanks in advance","can you install a carport, thanks in advance","do you do outdoor jobs, thanks in advance"],"answerNL":"Schuttingen, hekken, vlonders en carports staan in de dienstenlijst.","answerEN":"Fences, gates, decking and carports are listed services."},{"id":"extra-small","nl":["Hoi, hangen jullie gordijnrails op","Hoi, kunnen jullie een schilderij ophangen","Hoi, doen jullie kleine klusjes","Hoi, kunnen jullie plinten monteren","Hoi, kunnen jullie iets kitten","hangen jullie gordijnrails op, alvast bedankt","kunnen jullie een schilderij ophangen, alvast bedankt","doen jullie kleine klusjes, alvast bedankt","kunnen jullie plinten monteren, alvast bedankt","kunnen jullie iets kitten, alvast bedankt"],"en":["Hello, do you hang curtain rails","Hello, can you hang a painting","Hello, do you do small odd jobs","Hello, can you fit skirting boards","Hello, do you apply sealant","do you hang curtain rails, thanks in advance","can you hang a painting, thanks in advance","do you do small odd jobs, thanks in advance","can you fit skirting boards, thanks in advance","do you apply sealant, thanks in advance"],"answerNL":"Kleine klussen, gordijnrails, ophangwerk, plinten en kitten staan in de dienstenlijst.","answerEN":"Small repairs, curtain rails, hanging objects, skirting boards and sealant work are listed."},{"id":"extra-moving","nl":["Hoi, kunnen jullie een piano vervoeren","Hoi, verplaatsen jullie meubels","Hoi, helpen jullie met een interne verhuizing","Hoi, kan een voertuig vervoerd worden","Hoi, kunnen jullie spullen afvoeren","kunnen jullie een piano vervoeren, alvast bedankt","verplaatsen jullie meubels, alvast bedankt","helpen jullie met een interne verhuizing, alvast bedankt","kan een voertuig vervoerd worden, alvast bedankt","kunnen jullie spullen afvoeren, alvast bedankt"],"en":["Hello, can you transport a piano","Hello, do you move furniture","Hello, can you move items within a building","Hello, do you transport vehicles","Hello, can you remove unwanted items","can you transport a piano, thanks in advance","do you move furniture, thanks in advance","can you move items within a building, thanks in advance","do you transport vehicles, thanks in advance","can you remove unwanted items, thanks in advance"],"answerNL":"Transport van piano’s, meubels en voertuigen, interne verhuizingen en afvoer staan vermeld. Bevestig mogelijkheden per opdracht.","answerEN":"Transport of pianos, furniture and vehicles, internal moves and removal are listed. Confirm availability for your job."},{"id":"extra-stairs","nl":["Hoi, repareren jullie een trap","Hoi, kan mijn trap onderhouden worden","Hoi, kunnen jullie een beschadigde trede herstellen","Hoi, helpen jullie met traprenovatie","Hoi, kunnen jullie een trap nakijken","repareren jullie een trap, alvast bedankt","kan mijn trap onderhouden worden, alvast bedankt","kunnen jullie een beschadigde trede herstellen, alvast bedankt","helpen jullie met traprenovatie, alvast bedankt","kunnen jullie een trap nakijken, alvast bedankt"],"en":["Hello, do you repair stairs","Hello, can you maintain my staircase","Hello, can you fix a damaged step","Hello, do you renovate stairs","Hello, can you inspect a staircase","do you repair stairs, thanks in advance","can you maintain my staircase, thanks in advance","can you fix a damaged step, thanks in advance","do you renovate stairs, thanks in advance","can you inspect a staircase, thanks in advance"],"answerNL":"Trap repareren of onderhouden is een vermelde dienst. Bespreek het type schade vooraf.","answerEN":"Stair repair or maintenance is listed. Describe the type of damage before booking."},{"id":"extra-fireplace","nl":["Hoi, kunnen jullie mijn openhaard repareren","Hoi, doen jullie onderhoud aan haarden","Hoi, kan een haard worden nagekeken","Hoi, repareren jullie een schouw","Hoi, helpen jullie bij openhaardproblemen","kunnen jullie mijn openhaard repareren, alvast bedankt","doen jullie onderhoud aan haarden, alvast bedankt","kan een haard worden nagekeken, alvast bedankt","repareren jullie een schouw, alvast bedankt","helpen jullie bij openhaardproblemen, alvast bedankt"],"en":["Hello, can you repair my fireplace","Hello, do you maintain fireplaces","Hello, can you check a fireplace","Hello, do you repair fireplace surrounds","Hello, can you help with fireplace problems","can you repair my fireplace, thanks in advance","do you maintain fireplaces, thanks in advance","can you check a fireplace, thanks in advance","do you repair fireplace surrounds, thanks in advance","can you help with fireplace problems, thanks in advance"],"answerNL":"Openhaard repareren of onderhouden staat in de lijst. Veiligheidsinspecties of certificeringen zijn niet bevestigd.","answerEN":"Fireplace repair or maintenance is listed. Safety inspections or certifications are not confirmed."},{"id":"extra-paint","nl":["Hoi, kunnen jullie kozijnen lakken","Hoi, vernissen jullie meubels","Hoi, doen jullie lakwerk","Hoi, kunnen jullie hout afwerken","Hoi, kan een meubel opnieuw gelakt worden","kunnen jullie kozijnen lakken, alvast bedankt","vernissen jullie meubels, alvast bedankt","doen jullie lakwerk, alvast bedankt","kunnen jullie hout afwerken, alvast bedankt","kan een meubel opnieuw gelakt worden, alvast bedankt"],"en":["Hello, do you lacquer window frames","Hello, can you varnish furniture","Hello, do you offer lacquering","Hello, can you finish wood","Hello, can you refinish furniture","do you lacquer window frames, thanks in advance","can you varnish furniture, thanks in advance","do you offer lacquering, thanks in advance","can you finish wood, thanks in advance","can you refinish furniture, thanks in advance"],"answerNL":"Vernissen of lakken van kozijnen en meubels staat op de dienstenlijst.","answerEN":"Varnishing or lacquering frames and furniture is listed."},{"id":"extra-quality","nl":["Hoi, hoe bewaken jullie kwaliteit","Hoi, werken jullie netjes","Hoi, wie is mijn aanspreekpunt","Hoi, waarom let me bouw kiezen","Hoi, wat maakt jullie anders","hoe bewaken jullie kwaliteit, alvast bedankt","werken jullie netjes, alvast bedankt","wie is mijn aanspreekpunt, alvast bedankt","waarom let me bouw kiezen, alvast bedankt","wat maakt jullie anders, alvast bedankt"],"en":["Hello, how do you ensure quality","Hello, do you work neatly","Hello, who is my point of contact","Hello, why choose let me bouw","Hello, what makes you different","how do you ensure quality, thanks in advance","do you work neatly, thanks in advance","who is my point of contact, thanks in advance","why choose let me bouw, thanks in advance","what makes you different, thanks in advance"],"answerNL":"Let me bouw benadrukt technisch inzicht, aandacht voor detail, duidelijke afspraken en één aanspreekpunt.","answerEN":"Let me bouw emphasizes technical insight, attention to detail, clear agreements and one point of contact."},{"id":"extra-safety","nl":["Hoi, werken jullie veilig","Hoi, wat als er asbest is","Hoi, heb ik een vergunning nodig","Hoi, moet ik een constructeur inschakelen","Hoi, kan een draagmuur weg","werken jullie veilig, alvast bedankt","wat als er asbest is, alvast bedankt","heb ik een vergunning nodig, alvast bedankt","moet ik een constructeur inschakelen, alvast bedankt","kan een draagmuur weg, alvast bedankt"],"en":["Hello, do you work safely","Hello, what if there is asbestos","Hello, do I need a permit","Hello, should I hire a structural engineer","Hello, can a load bearing wall go","do you work safely, thanks in advance","what if there is asbestos, thanks in advance","do I need a permit, thanks in advance","should I hire a structural engineer, thanks in advance","can a load bearing wall go, thanks in advance"],"answerNL":"Voor asbest, constructieve ingrepen en vergunningen is een bevoegde specialist of gemeentecheck nodig. Laat dit eerst beoordelen.","answerEN":"For asbestos, structural changes and permits, seek qualified assessment or a local-authority check first."},{"id":"booking-details","nl":["Hoi, welke gegevens hebben jullie nodig","Hoi, wat moet ik invullen bij een aanvraag","Hoi, moet ik mijn adres opgeven","Hoi, hoe omschrijf ik mijn klus","Hoi, welke informatie helpt bij boeken","welke gegevens hebben jullie nodig, alvast bedankt","wat moet ik invullen bij een aanvraag, alvast bedankt","moet ik mijn adres opgeven, alvast bedankt","hoe omschrijf ik mijn klus, alvast bedankt","welke informatie helpt bij boeken, alvast bedankt"],"en":["Hello, what details do you need","Hello, what should I enter in a request","Hello, must I provide my address","Hello, how do I describe the job","Hello, what information helps when booking","what details do you need, thanks in advance","what should I enter in a request, thanks in advance","must I provide my address, thanks in advance","how do I describe the job, thanks in advance","what information helps when booking, thanks in advance"],"answerNL":"Vermeld het type klus, locatie, woningtype, gewenste planning en zo mogelijk foto’s. Deel persoonlijke gegevens alleen via het officiële aanvraagkanaal.","answerEN":"Include job type, location, property type, desired timing and photos if possible. Share personal details only through the official booking channel."},{"id":"quote-comparison","nl":["Hoi, kan ik offertes vergelijken","Hoi, waar moet ik op letten in de offerte","Hoi, zit materiaal in de prijs","Hoi, zijn er extra kosten mogelijk","Hoi, wat staat er in een goede offerte","kan ik offertes vergelijken, alvast bedankt","waar moet ik op letten in de offerte, alvast bedankt","zit materiaal in de prijs, alvast bedankt","zijn er extra kosten mogelijk, alvast bedankt","wat staat er in een goede offerte, alvast bedankt"],"en":["Hello, can I compare quotes","Hello, what should I check in a quote","Hello, are materials included","Hello, could there be extra charges","Hello, what makes a clear estimate","can I compare quotes, thanks in advance","what should I check in a quote, thanks in advance","are materials included, thanks in advance","could there be extra charges, thanks in advance","what makes a clear estimate, thanks in advance"],"answerNL":"Vergelijk werkzaamheden, materialen, btw, planning, afvoer en eventuele meerkosten. Vraag ontbrekende posten schriftelijk na.","answerEN":"Compare scope, materials, VAT, schedule, disposal and possible extras. Ask for missing details in writing."},{"id":"scheduling","nl":["Hoi, kan ik een voorkeursdatum kiezen","Hoi, hoe plan ik een klusdatum","Hoi, kan de klus in fases","Hoi, kunnen jullie meerdere dagen komen","Hoi, hoe werkt de werkplanning","kan ik een voorkeursdatum kiezen, alvast bedankt","hoe plan ik een klusdatum, alvast bedankt","kan de klus in fases, alvast bedankt","kunnen jullie meerdere dagen komen, alvast bedankt","hoe werkt de werkplanning, alvast bedankt"],"en":["Hello, can I choose a preferred date","Hello, how do I schedule a job date","Hello, can work be phased","Hello, can you visit on several days","Hello, how is work scheduled","can I choose a preferred date, thanks in advance","how do I schedule a job date, thanks in advance","can work be phased, thanks in advance","can you visit on several days, thanks in advance","how is work scheduled, thanks in advance"],"answerNL":"Geef je voorkeursdata door bij je aanvraag. De exacte planning en fasering moeten rechtstreeks worden afgestemd.","answerEN":"Provide preferred dates in your request. The exact schedule and phasing must be agreed directly."},{"id":"urgent-leak","nl":["Hoi, ik heb een acute lekkage","Hoi, wat doe ik bij wateroverlast","Hoi, kan ik direct hulp krijgen bij lekkage","Hoi, is er een noodnummer","Hoi, wat als het water blijft lopen","ik heb een acute lekkage, alvast bedankt","wat doe ik bij wateroverlast, alvast bedankt","kan ik direct hulp krijgen bij lekkage, alvast bedankt","is er een noodnummer, alvast bedankt","wat als het water blijft lopen, alvast bedankt"],"en":["Hello, I have an urgent leak","Hello, what should I do about flooding","Hello, can I get immediate leak help","Hello, is there an emergency number","Hello, what if water keeps running","I have an urgent leak, thanks in advance","what should I do about flooding, thanks in advance","can I get immediate leak help, thanks in advance","is there an emergency number, thanks in advance","what if water keeps running, thanks in advance"],"answerNL":"Er is geen 24-uurs spoeddienst bevestigd. Sluit indien veilig de watertoevoer af en neem bij direct gevaar contact op met de passende hulpdienst of een erkende spoedloodgieter.","answerEN":"No 24-hour emergency service is confirmed. If safe, turn off the water supply and contact an appropriate emergency service or qualified emergency plumber for immediate danger."},{"id":"electric-safety","nl":["Hoi, kunnen jullie stopcontacten vervangen","Hoi, doen jullie meterkasten","Hoi, mag ik zelf aan elektra werken","Hoi, kunnen jullie een groep aanleggen","Hoi, helpen jullie bij kortsluiting","kunnen jullie stopcontacten vervangen, alvast bedankt","doen jullie meterkasten, alvast bedankt","mag ik zelf aan elektra werken, alvast bedankt","kunnen jullie een groep aanleggen, alvast bedankt","helpen jullie bij kortsluiting, alvast bedankt"],"en":["Hello, can you replace sockets","Hello, do you work on fuse boxes","Hello, can I do electrical work myself","Hello, can you install a circuit","Hello, can you fix a short circuit","can you replace sockets, thanks in advance","do you work on fuse boxes, thanks in advance","can I do electrical work myself, thanks in advance","can you install a circuit, thanks in advance","can you fix a short circuit, thanks in advance"],"answerNL":"Elektrische installatiewerkzaamheden staan niet expliciet in de dienstenlijst. Laat risicovol werk door een bevoegde elektricien beoordelen.","answerEN":"Electrical installation work is not explicitly listed. Have hazardous work assessed by a qualified electrician."},{"id":"gas-safety","nl":["Hoi, doen jullie gasleidingen","Hoi, kunnen jullie een gaskraan plaatsen","Hoi, ik ruik gas wat nu","Hoi, kunnen jullie een cv aansluiten","Hoi, repareren jullie gasinstallaties","doen jullie gasleidingen, alvast bedankt","kunnen jullie een gaskraan plaatsen, alvast bedankt","ik ruik gas wat nu, alvast bedankt","kunnen jullie een cv aansluiten, alvast bedankt","repareren jullie gasinstallaties, alvast bedankt"],"en":["Hello, do you work on gas pipes","Hello, can you install a gas valve","Hello, I smell gas what now","Hello, can you connect a boiler","Hello, do you repair gas systems","do you work on gas pipes, thanks in advance","can you install a gas valve, thanks in advance","I smell gas what now, thanks in advance","can you connect a boiler, thanks in advance","do you repair gas systems, thanks in advance"],"answerNL":"Gaswerk staat niet als dienst vermeld. Bij een vermoed gaslek: vermijd vonken, ga naar buiten en bel de lokale storingsdienst of hulpdiensten.","answerEN":"Gas work is not listed. For a suspected gas leak, avoid sparks, leave the area and contact the local gas emergency service or emergency responders."},{"id":"permits","nl":["Hoi, wie vraagt de vergunning aan","Hoi, is een omgevingsvergunning nodig","Hoi, kan ik zonder vergunning verbouwen","Hoi, hoe controleer ik bouwregels","Hoi, helpen jullie met een vergunning","wie vraagt de vergunning aan, alvast bedankt","is een omgevingsvergunning nodig, alvast bedankt","kan ik zonder vergunning verbouwen, alvast bedankt","hoe controleer ik bouwregels, alvast bedankt","helpen jullie met een vergunning, alvast bedankt"],"en":["Hello, who applies for permits","Hello, is planning permission needed","Hello, can I renovate without a permit","Hello, how do I check building rules","Hello, do you handle permits","who applies for permits, thanks in advance","is planning permission needed, thanks in advance","can I renovate without a permit, thanks in advance","how do I check building rules, thanks in advance","do you handle permits, thanks in advance"],"answerNL":"Vergunningen en aanvraagbegeleiding zijn niet bevestigd. Controleer de regels via het Omgevingsloket of je gemeente voordat het werk begint.","answerEN":"Permit application services are not confirmed. Check local building rules with the municipality or relevant permit portal before starting."},{"id":"neighbor","nl":["Hoi, moet ik buren informeren","Hoi, wat als mijn buren bezwaar maken","Hoi, hoe voorkom ik burenoverlast","Hoi, kunnen jullie rekening houden met buren","Hoi, mag er in het weekend worden geklust","moet ik buren informeren, alvast bedankt","wat als mijn buren bezwaar maken, alvast bedankt","hoe voorkom ik burenoverlast, alvast bedankt","kunnen jullie rekening houden met buren, alvast bedankt","mag er in het weekend worden geklust, alvast bedankt"],"en":["Hello, should I inform neighbors","Hello, what if neighbors object","Hello, how can I reduce neighbor disruption","Hello, can you consider neighbors","Hello, is weekend work allowed","should I inform neighbors, thanks in advance","what if neighbors object, thanks in advance","how can I reduce neighbor disruption, thanks in advance","can you consider neighbors, thanks in advance","is weekend work allowed, thanks in advance"],"answerNL":"Informeer buren bij overlastgevoelig werk en controleer lokale regels voor werktijden. Stem de planning vooraf af.","answerEN":"Inform neighbors before disruptive work and check local working-hour rules. Agree on the schedule beforehand."},{"id":"apartment","nl":["Hoi, werken jullie in appartementen","Hoi, kunnen jullie in een flat klussen","Hoi, moet de vve akkoord geven","Hoi, hoe zit het met een lift","Hoi, kan een klus op een verdieping","werken jullie in appartementen, alvast bedankt","kunnen jullie in een flat klussen, alvast bedankt","moet de vve akkoord geven, alvast bedankt","hoe zit het met een lift, alvast bedankt","kan een klus op een verdieping, alvast bedankt"],"en":["Hello, do you work in apartments","Hello, can you work in a flat","Hello, do I need HOA approval","Hello, what about elevator access","Hello, can you work on an upper floor","do you work in apartments, thanks in advance","can you work in a flat, thanks in advance","do I need HOA approval, thanks in advance","what about elevator access, thanks in advance","can you work on an upper floor, thanks in advance"],"answerNL":"Vermeld bij de aanvraag dat het om een appartement gaat, inclusief verdieping, toegang en eventuele VvE-toestemming.","answerEN":"State that the property is an apartment, including floor, access and any building association approval."},{"id":"occupied-home","nl":["Hoi, kan ik blijven wonen tijdens verbouwen","Hoi, moet mijn huis leeg","Hoi, kan ik mijn keuken blijven gebruiken","Hoi, hoe beschermen jullie meubels","Hoi, hoe bereid ik mijn woning voor","kan ik blijven wonen tijdens verbouwen, alvast bedankt","moet mijn huis leeg, alvast bedankt","kan ik mijn keuken blijven gebruiken, alvast bedankt","hoe beschermen jullie meubels, alvast bedankt","hoe bereid ik mijn woning voor, alvast bedankt"],"en":["Hello, can I live at home during renovation","Hello, must my house be empty","Hello, can I keep using my kitchen","Hello, how do you protect furniture","Hello, how do I prepare my home","can I live at home during renovation, thanks in advance","must my house be empty, thanks in advance","can I keep using my kitchen, thanks in advance","how do you protect furniture, thanks in advance","how do I prepare my home, thanks in advance"],"answerNL":"Of je thuis kunt blijven hangt van de klus af. Bespreek stofafscherming, water, stroom en toegankelijkheid vooraf.","answerEN":"Whether you can remain at home depends on the work. Discuss dust protection, water, electricity and access beforehand."},{"id":"old-house","nl":["Hoi, werken jullie aan oude huizen","Hoi, kan een jaren dertig woning worden gerenoveerd","Hoi, hoe zit het met verborgen gebreken","Hoi, kunnen jullie monumenten aanpakken","Hoi, is renovatie van oud hout mogelijk","werken jullie aan oude huizen, alvast bedankt","kan een jaren dertig woning worden gerenoveerd, alvast bedankt","hoe zit het met verborgen gebreken, alvast bedankt","kunnen jullie monumenten aanpakken, alvast bedankt","is renovatie van oud hout mogelijk, alvast bedankt"],"en":["Hello, do you work on older houses","Hello, can you renovate a 1930s home","Hello, what about hidden defects","Hello, do you work on listed buildings","Hello, can old timber be restored","do you work on older houses, thanks in advance","can you renovate a 1930s home, thanks in advance","what about hidden defects, thanks in advance","do you work on listed buildings, thanks in advance","can old timber be restored, thanks in advance"],"answerNL":"De mogelijkheden hangen af van de staat van het pand. Bij monumenten of verborgen gebreken kan aanvullend onderzoek of toestemming nodig zijn.","answerEN":"Feasibility depends on the building condition. Listed buildings or hidden defects may require additional assessment or permission."},{"id":"energy","nl":["Hoi, helpen jullie met energiebesparing","Hoi, kan isolatie mijn huis warmer maken","Hoi, welke isolatie bespaart energie","Hoi, kan ik tocht verminderen","Hoi, geven jullie energieadvies","helpen jullie met energiebesparing, alvast bedankt","kan isolatie mijn huis warmer maken, alvast bedankt","welke isolatie bespaart energie, alvast bedankt","kan ik tocht verminderen, alvast bedankt","geven jullie energieadvies, alvast bedankt"],"en":["Hello, can you help save energy","Hello, will insulation make my home warmer","Hello, which insulation saves energy","Hello, can you reduce drafts","Hello, do you give energy advice","can you help save energy, thanks in advance","will insulation make my home warmer, thanks in advance","which insulation saves energy, thanks in advance","can you reduce drafts, thanks in advance","do you give energy advice, thanks in advance"],"answerNL":"Warmte-isolatie is een vermelde dienst. Concrete besparing en subsidie hangen af van woning en maatregel; vraag een passende beoordeling.","answerEN":"Thermal insulation is listed. Savings and grants depend on the property and measure; request a suitable assessment."},{"id":"subsidy","nl":["Hoi, kan ik subsidie krijgen","Hoi, helpen jullie met isolatiesubsidie","Hoi, is er een regeling voor renovatie","Hoi, hoe werkt subsidie aanvragen","Hoi, kan ik isde gebruiken","kan ik subsidie krijgen, alvast bedankt","helpen jullie met isolatiesubsidie, alvast bedankt","is er een regeling voor renovatie, alvast bedankt","hoe werkt subsidie aanvragen, alvast bedankt","kan ik isde gebruiken, alvast bedankt"],"en":["Hello, can I get a grant","Hello, do you help with insulation subsidies","Hello, is there renovation funding","Hello, how do I apply for a grant","Hello, can I use an energy subsidy","can I get a grant, thanks in advance","do you help with insulation subsidies, thanks in advance","is there renovation funding, thanks in advance","how do I apply for a grant, thanks in advance","can I use an energy subsidy, thanks in advance"],"answerNL":"Subsidieadvies of -aanvragen zijn niet als dienst vermeld. Controleer actuele voorwaarden bij RVO en je gemeente.","answerEN":"Grant applications are not listed as a service. Check current eligibility with the relevant government agency and municipality."},{"id":"design","nl":["Hoi, maken jullie een ontwerp","Hoi, kan ik een schets laten maken","Hoi, helpen jullie met indeling","Hoi, kan ik een plattegrond sturen","Hoi, doen jullie interieuradvies","maken jullie een ontwerp, alvast bedankt","kan ik een schets laten maken, alvast bedankt","helpen jullie met indeling, alvast bedankt","kan ik een plattegrond sturen, alvast bedankt","doen jullie interieuradvies, alvast bedankt"],"en":["Hello, do you create designs","Hello, can you make a sketch","Hello, can you advise on layout","Hello, can I send a floor plan","Hello, do you provide interior design advice","do you create designs, thanks in advance","can you make a sketch, thanks in advance","can you advise on layout, thanks in advance","can I send a floor plan, thanks in advance","do you provide interior design advice, thanks in advance"],"answerNL":"Ontwerp- en interieuradvies zijn niet expliciet bevestigd. Stuur je plannen mee en vraag welke voorbereiding mogelijk is.","answerEN":"Design and interior consultancy are not explicitly confirmed. Send your plans and ask what preparation is available."},{"id":"product-choice","nl":["Hoi, welk merk gebruiken jullie","Hoi, kan ik een bepaald merk kiezen","Hoi, welke tegels raden jullie aan","Hoi, welk hout is geschikt","Hoi, kan ik een productlink sturen","welk merk gebruiken jullie, alvast bedankt","kan ik een bepaald merk kiezen, alvast bedankt","welke tegels raden jullie aan, alvast bedankt","welk hout is geschikt, alvast bedankt","kan ik een productlink sturen, alvast bedankt"],"en":["Hello, which brands do you use","Hello, can I choose a specific brand","Hello, which tiles do you recommend","Hello, what timber is suitable","Hello, can I send a product link","which brands do you use, thanks in advance","can I choose a specific brand, thanks in advance","which tiles do you recommend, thanks in advance","what timber is suitable, thanks in advance","can I send a product link, thanks in advance"],"answerNL":"Het bedrijf noemt DeWalt-gereedschap, maar geen vaste merkenlijst voor materialen. Stem productkeuze en geschiktheid af bij je aanvraag.","answerEN":"The business mentions DeWalt tools but no fixed materials brand list. Confirm product choice and suitability in your request."},{"id":"maintenance","nl":["Hoi, doen jullie periodiek onderhoud","Hoi, kan ik een onderhoudsafspraak maken","Hoi, hoe vaak moet ik onderhoud doen","Hoi, helpen jullie met kleine reparaties","Hoi, kan ik terugkerend onderhoud boeken","doen jullie periodiek onderhoud, alvast bedankt","kan ik een onderhoudsafspraak maken, alvast bedankt","hoe vaak moet ik onderhoud doen, alvast bedankt","helpen jullie met kleine reparaties, alvast bedankt","kan ik terugkerend onderhoud boeken, alvast bedankt"],"en":["Hello, do you offer periodic maintenance","Hello, can I book maintenance","Hello, how often should I maintain things","Hello, do you handle minor repairs","Hello, can I arrange recurring maintenance","do you offer periodic maintenance, thanks in advance","can I book maintenance, thanks in advance","how often should I maintain things, thanks in advance","do you handle minor repairs, thanks in advance","can I arrange recurring maintenance, thanks in advance"],"answerNL":"Verschillende onderhouds- en reparatiediensten staan vermeld. Een onderhoudsabonnement is niet bevestigd.","answerEN":"Several maintenance and repair services are listed. A maintenance subscription is not confirmed."},{"id":"aftercare","nl":["Hoi, wat als ik later een probleem ontdek","Hoi, kan ik na oplevering contact opnemen","Hoi, hoe meld ik een klacht","Hoi, wie helpt bij nazorg","Hoi, wat doe ik als iets niet goed is","wat als ik later een probleem ontdek, alvast bedankt","kan ik na oplevering contact opnemen, alvast bedankt","hoe meld ik een klacht, alvast bedankt","wie helpt bij nazorg, alvast bedankt","wat doe ik als iets niet goed is, alvast bedankt"],"en":["Hello, what if I find an issue later","Hello, can I contact you after completion","Hello, how do I make a complaint","Hello, who handles aftercare","Hello, what if something is not right","what if I find an issue later, thanks in advance","can I contact you after completion, thanks in advance","how do I make a complaint, thanks in advance","who handles aftercare, thanks in advance","what if something is not right, thanks in advance"],"answerNL":"Meld het probleem met foto’s en de opdrachtdetails via letmebouw@gmail.com. Specifieke garantie- of klachttermijnen staan niet op de site.","answerEN":"Report the issue with photos and job details to letmebouw@gmail.com. Specific warranty or complaint periods are not listed."},{"id":"payment-method","nl":["Hoi, kan ik pinnen","Hoi, accepteren jullie contant geld","Hoi, kan ik met ideal betalen","Hoi, is bankoverschrijving mogelijk","Hoi, welke betaalmethodes zijn er","kan ik pinnen, alvast bedankt","accepteren jullie contant geld, alvast bedankt","kan ik met ideal betalen, alvast bedankt","is bankoverschrijving mogelijk, alvast bedankt","welke betaalmethodes zijn er, alvast bedankt"],"en":["Hello, can I pay by card","Hello, do you accept cash","Hello, can I pay online","Hello, is bank transfer possible","Hello, which payment methods do you accept","can I pay by card, thanks in advance","do you accept cash, thanks in advance","can I pay online, thanks in advance","is bank transfer possible, thanks in advance","which payment methods do you accept, thanks in advance"],"answerNL":"Betaalmethodes zijn niet gepubliceerd. Vraag vooraf hoe en wanneer betaling plaatsvindt.","answerEN":"Payment methods are not published. Confirm how and when payment is due before agreeing."},{"id":"privacy","nl":["Hoi, wat gebeurt er met mijn gegevens","Hoi, slaat de chatbot mijn vragen op","Hoi, kan ik persoonsgegevens delen","Hoi, gebruiken jullie cookies","Hoi, hoe veilig is de chatbot","wat gebeurt er met mijn gegevens, alvast bedankt","slaat de chatbot mijn vragen op, alvast bedankt","kan ik persoonsgegevens delen, alvast bedankt","gebruiken jullie cookies, alvast bedankt","hoe veilig is de chatbot, alvast bedankt"],"en":["Hello, what happens to my data","Hello, does the chatbot save my questions","Hello, can I share personal data","Hello, do you use cookies","Hello, how private is this chat","what happens to my data, thanks in advance","does the chatbot save my questions, thanks in advance","can I share personal data, thanks in advance","do you use cookies, thanks in advance","how private is this chat, thanks in advance"],"answerNL":"Deze lokale chatbot verstuurt vragen niet naar een AI-API. Deel geen gevoelige gegevens in de chat; voor aanvragen gebruik je Werkspot of e-mail.","answerEN":"This local chatbot does not send questions to an AI API. Do not enter sensitive data in chat; use Werkspot or email for enquiries."},{"id":"languages","nl":["Hoi, spreken jullie engels","Hoi, kan ik in het engels vragen stellen","Hoi, hoe verander ik de taal","Hoi, is er een nederlandse versie","Hoi, kan ik de site vertalen","spreken jullie engels, alvast bedankt","kan ik in het engels vragen stellen, alvast bedankt","hoe verander ik de taal, alvast bedankt","is er een nederlandse versie, alvast bedankt","kan ik de site vertalen, alvast bedankt"],"en":["Hello, do you speak Dutch","Hello, can I ask in English","Hello, how do I change the language","Hello, is there a Dutch version","Hello, can I switch languages","do you speak Dutch, thanks in advance","can I ask in English, thanks in advance","how do I change the language, thanks in advance","is there a Dutch version, thanks in advance","can I switch languages, thanks in advance"],"answerNL":"Gebruik de NL | EN-knoppen bovenaan de website om van taal te wisselen. De chatbot heeft antwoorden in beide talen.","answerEN":"Use the NL | EN buttons in the header to switch languages. The chatbot has answers in both languages."}];
+            const normalizeFaq = text => String(text).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+            const userTokens = new Set(normalizeFaq(q).split(' ').filter(Boolean));
+            let bestFaq = null, bestScore = 0;
+            for (const entry of expandedFaq) {
+                for (const phrase of entry[english ? 'en' : 'nl']) {
+                    const normalized = normalizeFaq(phrase);
+                    if (normalized === normalizeFaq(q)) return english ? entry.answerEN : entry.answerNL;
+                    const tokens = normalized.split(' ').filter(w => w.length > 2);
+                    const hits = tokens.filter(w => userTokens.has(w)).length;
+                    const score = tokens.length ? hits / tokens.length : 0;
+                    if (hits >= 3 && score > bestScore) { bestScore = score; bestFaq = entry; }
+                }
+            }
+            if (bestFaq && bestScore >= 0.82) return english ? bestFaq.answerEN : bestFaq.answerNL;
+            if (/^(hoi|hallo|hey|hi|hello|goedemorgen|goedemiddag|goedenavond|good morning|good afternoon|good evening)\b/.test(q))
+                return say('Hoi! Ik help met diensten, prijzen, afspraken, werkgebied, ervaring en contact. Wat wil je weten?', 'Hello! I can help with services, prices, appointments, service area, experience and contact. What would you like to know?');
+            if (has('bedankt','dankje','dank u','thanks','thank you','cheers')) return say('Graag gedaan! Kan ik nog ergens mee helpen?', 'You are welcome! Anything else I can help with?');
+            if (has('doei','tot ziens','bye','goodbye')) return say('Tot ziens en graag tot snel!', 'Goodbye, hope to hear from you soon!');
+            if (has('mens spreken','medewerker','persoon spreken','human','real person','someone to talk','call me'))
+                return say(`Je kunt rechtstreeks contact opnemen via ${mail}. Een telefoonnummer staat niet op de website.`, `You can contact the team directly at ${mail}. No phone number is listed on the website.`);
+            if (has('storing','website werkt','site werkt','bug','error','technical issue','website problem','broken website','site error'))
+                return say(`Voor problemen met de website: ${techMail}. Voor klussen: ${mail}.`, `For website problems: ${techMail}. For project enquiries: ${mail}.`);
+            if (has('afspraak','boeken','inplannen','werkspot','aanvragen','appointment','book','schedule','hire','request a visit'))
+                return say(`Afspraken lopen via Werkspot: ${link}. Vermeld de klus, locatie, woningtype, een korte omschrijving en liefst foto's.`, `Appointments go through Werkspot: ${link}. Include the job, location, property type, a short description and ideally photos.`);
+            if (has('prijs','kosten','kost','tarief','offerte','euro','budget','duur','price','cost','quote','estimate','hourly rate','rates','cheap','expensive','discount','betaling','payment','invoice','factuur','btw') || /\bvat\b/.test(q))
+                return say(`Er staan geen vaste tarieven, betaalvoorwaarden of kortingen op de site. De kosten hangen af van werk, materialen en situatie. ${book} Voeg foto's en afmetingen toe voor een gerichte beoordeling.`, `No fixed rates, payment terms or discounts are published. Cost depends on the work, materials and site conditions. ${book} Include photos and dimensions for a more useful assessment.`);
+            if (has('openingstijd','openingsuren','wanneer open','beschikbaar','wachttijd','spoed','vandaag','morgen','weekend','opening hours','business hours','availability','available','emergency','urgent','today','tomorrow','weekend','how soon'))
+                return say(`Openingstijden, spoedservice en beschikbaarheid zijn niet vermeld. ${book} Of mail ${mail}.`, `Opening hours, emergency service and availability are not listed. ${book} Or email ${mail}.`);
+            if (has('werkgebied','regio','welke plaatsen','waar werken','reisafstand','locatie','adres','postcode','service area','where do you work','locations','travel distance','postcode','address','based'))
+                return say(`Een vast werkgebied of bezoekadres staat niet op de website. Geef je postcode en plaats door bij je aanvraag. ${book}`, `No fixed service area or business address is listed. Include your postcode and town when enquiring. ${book}`);
+            if (has('telefoon','bellen','whatsapp','phone','telephone','call','mobile number'))
+                return say(`Een telefoonnummer of WhatsApp-contact staat niet op de website. Mail ${mail} of gebruik Werkspot: ${link}.`, `No telephone or WhatsApp number is listed. Email ${mail} or use Werkspot: ${link}.`);
+            if (has('email','e-mail','mail','contact','bereikbaar','reach','get in touch'))
+                return say(`Algemene vragen: ${mail}. Websiteproblemen: ${techMail}. Afspraken: ${link}.`, `General enquiries: ${mail}. Website issues: ${techMail}. Appointments: ${link}.`);
+            if (has('garantie','verzeker','certific','keurmerk','kvk','voorwaarden','contract','warranty','guarantee','insured','insurance','certified','registration','terms'))
+                return say(`Over garantie, verzekering, certificering en voorwaarden staat geen specifieke informatie op de website. Vraag dit vooraf na via ${mail}.`, `The website does not specify warranty, insurance, certification or contract terms. Please confirm these before booking via ${mail}.`);
+            if (has('vergunning','draagmuur','fundering','constructie','asbest','elektra','gasleiding','permit','load bearing','foundation','structural','asbestos','electrical','gas pipe'))
+                return say(`Bij constructieve, elektrische of gaswerkzaamheden kan een specialist of vergunning nodig zijn. Laat de situatie vooraf beoordelen; de website bevestigt niet dat al deze werkzaamheden worden uitgevoerd. ${contact}`, `Structural, electrical or gas work may require a qualified specialist or permit. Get an assessment first; the website does not confirm all such work is offered. ${contact}`);
+            if (has('dewalt','de walt','gereedschap','tools','equipment','sponsor','boormachine','tool brand'))
+                return say('Bij Let me bouw wordt volgens de website ongeveer **75% van het gereedschap van DeWalt** gebruikt. De keuze voor professioneel gereedschap past bij een werkwijze waarin maatvast werken, controle en een nette afwerking centraal staan. Bij renovatie en montage zijn bijvoorbeeld nauwkeurig boren en schroeven, gecontroleerd zagen en een consistente afstelling belangrijk: kleine afwijkingen kunnen zichtbaar worden bij tegelwerk, kozijnen, kasten of sanitair. Goed gereedschap kan het werk ondersteunen, maar de kwaliteit van het resultaat hangt óók af van de voorbereiding, materiaalkeuze, vakkennis en controle tijdens de uitvoering. De vermelding van DeWalt is **geen sponsoring** en betekent niet dat elk stuk gereedschap van dat merk is.', 'According to the website, **around 75% of the tools used by Let me bouw are DeWalt**. Professional-grade tools support an approach focused on accurate measurements, controlled installation and a clean finish. Renovation and fitting jobs benefit from precise drilling and fastening, controlled cutting and consistent alignment: small errors can become visible in tiles, frames, cabinets or bathroom fixtures. Tools can support consistent work, but the outcome also depends on preparation, materials, workmanship and quality checks. The DeWalt mention is **not sponsored** and does not mean every tool is made by that brand.');
+            if (has('ervaring','civiele','opgericht','sinds','over ons','waarom kiezen','wie zijn','oprichter','eigenaar','founder','owner','background','experience','civil engineering','about you','about us','why choose','since 2015','company'))
+                return say('**Over de oprichter van Let me bouw:** Op de website vertelt de oprichter dat hij ongeveer vijftien jaar geleden civiele techniek studeerde. Die technische achtergrond gebruikt hij om constructies en materialen beter te begrijpen en zorgvuldig te werken. Hij beschrijft **acht jaar praktijkervaring in het klusbedrijf**, met werkzaamheden aan onder meer woningen, badkamers en keukens. De geboorte van zijn dochter was voor hem het moment om volledig zelfstandig verder te gaan. Zijn uitgangspunt is persoonlijk vakmanschap: duidelijke afspraken, aandacht voor details, eerlijkheid en werken alsof het om zijn eigen huis gaat. De website vermeldt geen naam van de oprichter, dus die vul ik niet zelf in.', '**About the founder of Let me bouw:** On the website, the founder explains that he studied civil engineering about fifteen years ago. He applies that technical background to understanding structures and materials and working precisely. He describes **eight years of hands-on experience in the handyman and renovation trade**, including work on homes, bathrooms and kitchens. The birth of his daughter prompted him to become fully self-employed. His approach emphasizes personal craftsmanship, clear agreements, attention to detail, honesty and treating each project as if it were his own home. The website does not name the founder, so I will not invent a name.');
+            if (has('fotos','foto','portfolio','projecten','voorbeelden','gallery','photos','pictures','previous work','examples'))
+                return say('Bij “Vakmanschap in beeld” staat een galerij met zeven foto’s van een badkamerproject. Gebruik de pijlen om ze te bekijken.', 'The “Craftsmanship in pictures” section has seven bathroom-project photos. Use the arrows to browse them.');
+            if (has('wat doen','welke diensten','alle diensten','dienstenlijst','welke klussen','wat kan','what services','services do you offer','list services','what do you do','types of work','all services'))
+                return say(`Er zijn ${serviceNames.length} diensten in zes categorieën: ${groups.join('; ')}. Scroll naar “Wat kan Let me bouw?” voor de volledige lijst. ${book}`, `There are ${serviceNames.length} services across six categories: ${groups.join('; ')}. See “Our services” for the complete list. ${book}`);
+            // Synonyms are mapped to the actual services listed in this language.
+            const aliases = english ? {
+                bathroom:['bathroom','shower','bathtub','wet room'], kitchen:['kitchen','cabinets','extractor hood'],
+                toilet:['toilet','wc'], door:['door','lock','cat flap'], window:['window','glazing','glass','skylight'],
+                roof:['roof','gutter','downpipe','dormer'], insulation:['insulation','soundproof','fireproof'],
+                damp:['damp','moisture','waterproof'], outdoor:['fence','gate','decking','carport'],
+                renovation:['renovation','remodel','partition','ceiling','stairs','loft'],
+                transport:['transport','moving','debris','furniture'], small:['curtain','hanging','odd jobs','repairs','sealant']
+            } : {
+                bathroom:['badkamer','douche','badkuip','sanitair'], kitchen:['keuken','keukenkast','afzuigkap'],
+                toilet:['toilet','wc'], door:['deur','slot','kattenluik'], window:['raam','kozijnen','glas','dakraam'],
+                roof:['dak','dakgoot','regenpijp','dakkapel'], insulation:['isolatie','geluid','brandwerend'],
+                damp:['vocht','waterdicht','lekkage'], outdoor:['schutting','hek','vlonder','carport'],
+                renovation:['renovatie','verbouwing','wand','plafond','trap','vliering'],
+                transport:['transport','verhuizen','puin','meubels'], small:['gordijn','ophangen','kleine klus','kitten','reparatie']
+            };
+            const keywordGroups = {
+                bathroom:['bathroom','shower','bathtub','badkamer','douche','bad'], kitchen:['kitchen','cabinet','extractor','keuken','afzuigkap'],
+                toilet:['toilet','wc'], door:['door','lock','flap','deur','slot','luik'], window:['window','glaz','glass','raam','kozijn','skylight'],
+                roof:['roof','gutter','downpipe','dak','goot','regenpijp'], insulation:['insulation','isolatie'],
+                damp:['damp','vocht','waterproof','waterdicht'], outdoor:['fence','gate','decking','carport','schutting','hek','vlonder'],
+                renovation:['renovation','remodel','ceiling','partition','stairs','loft','renovatie','wand','plafond','trap','vliering'],
+                transport:['transport','moving','debris','furniture','verhuizen','puin','meubilair'],
+                small:['curtain','hang','odd job','repair','sealant','gordijn','ophangen','repar','kitten']
+            };
+            const selected = Object.keys(aliases).filter(k => aliases[k].some(w => q.includes(w)));
+            const genericWords = new Set(['install','replace','repair','renovate','placing','plaatsen','vervangen','repareren','reparatie','onderhoud','small','general','work','werken','maken','doen']);
+            const matches = serviceNames.filter(item => {
+                const text = item.toLowerCase();
+                if (selected.length) return selected.some(k => keywordGroups[k].some(w => text.includes(w)));
+                return text.split(/[^a-z0-9]+/).some(w => w.length >= 5 && !genericWords.has(w) && q.split(' ').includes(w));
+            });
+            if (matches.length) return say(`Dit lijkt te passen bij: **${matches.slice(0,5).join('**, **')}**. ${book} Vermeld wat er precies moet gebeuren en voeg zo mogelijk foto's toe.`, `Relevant services include: **${matches.slice(0,5).join('**, **')}**. ${book} Describe the work and add photos if possible.`);
+            if (has('kan je','kunnen jullie','doen jullie','is het mogelijk','can you','do you offer','could you'))
+                return say(`Ik kan dit niet bevestigen op basis van de dienstenlijst. Beschrijf je klus via ${mail} of ${link}.`, `I cannot confirm that from the published service list. Describe your project via ${mail} or ${link}.`);
+            return say(`Ik kan helpen met diensten, offertes, afspraken, openingstijden, werkgebied, gereedschap en contact. Ik weet het antwoord op deze specifieke vraag niet. ${contact}`, `I can help with services, quotes, appointments, hours, service area, tools and contact. I don't have a verified answer to that specific question. ${contact}`);
+        }
+        async function askGeminiWithWebsiteContext(userMessage, history) {
+            return getLocalFallbackAnswer(userMessage, history);
+        }
+        function initAiChatbot() {
+            const toggleBtn = document.getElementById('aiChatToggleBtn');
+            const closeBtn = document.getElementById('aiChatCloseBtn');
+            const chatWindow = document.getElementById('aiChatWindow');
+            const messagesEl = document.getElementById('aiChatMessages');
+            const form = document.getElementById('aiChatForm');
+            const input = document.getElementById('aiChatInput');
+            if (!toggleBtn || !closeBtn || !chatWindow || !messagesEl || !form || !input) return;
+
+            const history = [];
+
+            const logoAvatarHtml = `
+                <div class="w-7 h-7 rounded-full bg-espresso border border-gold/60 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg width="20" height="15" viewBox="0 0 120 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 74 V14 L46 28 V42" stroke="#E09A2B" stroke-width="4" stroke-linejoin="round"/>
+                        <path d="M46 42 L64 16 L84 16 L108 62" stroke="#E09A2B" stroke-width="4" stroke-linejoin="round"/>
+                        <line x1="10" y1="74" x2="110" y2="74" stroke="#E09A2B" stroke-width="4"/>
+                    </svg>
+                </div>
+            `;
+
+            const escapeHtml = (str) => str
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+
+            const formatBotMessage = (text) => {
+                const safe = escapeHtml(String(text));
+                return safe.replace(/(https?:\/\/[^\s<>]+|[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g, raw => {
+                    const value = raw.replace(/[.,!?;:]+$/, '');
+                    const suffix = raw.slice(value.length);
+                    const isMail = value.includes('@') && !value.startsWith('http');
+                    return `<a href="${isMail?'mailto:':''}${value}" ${isMail?'':'target="_blank" rel="noopener noreferrer"'} class="text-gold underline break-all hover:text-gold-hover">${value}</a>${suffix}`;
+                }).replace(/\*\*(.+?)\*\*/g, '<strong class="font-semibold text-espresso">$1</strong>').replace(/\n/g, '<br>');
+            };
+
+            const appendMessage = (role, text, isTyping = false) => {
+                const row = document.createElement('div');
+                row.className = role === 'user' ? 'flex justify-end' : 'flex items-start gap-2.5 min-w-0';
+
+                const bubble = document.createElement('div');
+                if (role === 'user') {
+                    bubble.className = 'bg-espresso text-cream px-3.5 py-2.5 rounded-2xl rounded-br-sm max-w-[82%] leading-relaxed break-words';
+                    bubble.textContent = text;
+                    row.appendChild(bubble);
+                } else {
+                    row.innerHTML = logoAvatarHtml;
+                    bubble.className = 'bg-white border border-espresso/10 text-espresso px-3.5 py-2.5 rounded-2xl rounded-bl-sm flex-1 min-w-0 leading-relaxed shadow-sm break-words';
+                    bubble.innerHTML = isTyping ? '<span class="text-espresso/60 italic">Even denken...</span>' : formatBotMessage(text);
+                    row.appendChild(bubble);
+                }
+
+                messagesEl.appendChild(row);
+                messagesEl.scrollTop = messagesEl.scrollHeight;
+                return row;
+            };
+
+            const welcomeText = 'Hoi! Ik ben de website-assistent van Let me bouw. Ik ken alle diensten, het verhaal achter het bedrijf, de DeWalt-info en de contactgegevens. Waar kan ik je mee helpen?';
+            appendMessage('bot', welcomeText);
+            history.push({ role: 'model', text: welcomeText });
+
+            const setOpen = (open) => {
+                chatWindow.classList.toggle('hidden', !open);
+                if (open) input.focus();
+            };
+
+            toggleBtn.addEventListener('click', () => { if (chatWindow.classList.contains('lmb-chat-fullscreen')) setFullscreen(false); setOpen(chatWindow.classList.contains('hidden')); });
+            const fullscreenBtn = document.getElementById('aiChatFullscreenBtn');
+            const setFullscreen = (enabled) => {
+                chatWindow.classList.toggle('lmb-chat-fullscreen', enabled);
+                fullscreenBtn.setAttribute('aria-pressed', String(enabled));
+                fullscreenBtn.textContent = enabled ? '❐' : '⛶';
+                fullscreenBtn.setAttribute('aria-label', enabled ? 'Normaal venster' : 'Volledig scherm in- of uitschakelen');
+                document.body.style.overflow = enabled ? 'hidden' : '';
+                if (enabled) chatWindow.classList.remove('hidden');
+                input.focus();
+            };
+            fullscreenBtn.addEventListener('click', () => setFullscreen(!chatWindow.classList.contains('lmb-chat-fullscreen')));
+            closeBtn.addEventListener('click', () => {
+                if (chatWindow.classList.contains('lmb-chat-fullscreen')) setFullscreen(false);
+                setOpen(false);
+            });
+            document.addEventListener('keydown', (event) => {
+                if (event.key === 'Escape' && chatWindow.classList.contains('lmb-chat-fullscreen')) setFullscreen(false);
+            });
+
+            const sendQuestion = async (question) => {
+                const trimmed = question.trim();
+                if (!trimmed || input.disabled) return;
+
+                appendMessage('user', trimmed);
+                history.push({ role: 'user', text: trimmed });
+                input.value = '';
+                input.disabled = true;
+
+                const typingRow = appendMessage('bot', '', true);
+                let answer;
+                try {
+                    answer = await askGeminiWithWebsiteContext(trimmed, history);
+                } catch (error) {
+                    answer = 'Er ging iets mis. Mail naar letmebouw@gmail.com.';
+                }
+                typingRow.remove();
+
+                appendMessage('bot', answer);
+                history.push({ role: 'model', text: answer });
+                input.disabled = false;
+                input.focus();
+            };
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                sendQuestion(input.value);
+            });
+
+            document.querySelectorAll('.ai-quick-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    setOpen(true);
+                    sendQuestion(btn.getAttribute('data-quick') || '');
+                });
+            });
+        }
+
+        function initGallery() {
+            const images = [
+                ['fotos/bad-3.jpg','Glazen douchecabine en toilet met grote lichte wand- en vloertegels'],
+                ['fotos/bvad4.jpg','Ruime badkamer met bad, dakraam en decoratieve tegelnis'],
+                ['fotos/bad2.jpg','Wastafelmeubel met dubbele wasbak en grote spiegel'],
+                ['fotos/bad1.jpg','Douchecabine en gereedschap tijdens de werkzaamheden'],
+                ['fotos/bad.jpg','Toilet en wandafwerking naast de douchecabine'],
+                ['fotos/bad7.jpg','Wastafelmeubel, spiegel en raam in de betegelde badkamer'],
+                ['fotos/bad67.jpg','Wastafel onder het raam en toilet in de badkamer']
+            ];
+            const img=document.getElementById('lmbGalleryImage');
+            const counter=document.getElementById('lmbGalleryCounter');
+            if (!img || !counter) return;
+            let index=0;
+            function show(step){index=(index+step+images.length)%images.length;img.src=images[index][0];img.alt=images[index][1];counter.textContent=`Foto ${index+1} van ${images.length}`;}
+            document.getElementById('lmbPrev').addEventListener('click',()=>show(-1));
+            document.getElementById('lmbNext').addEventListener('click',()=>show(1));
+        }
+
+        // Initialiseer alles na laden van de pagina
+        document.addEventListener('DOMContentLoaded', () => {
+            initGallery();
+            initServices();
+            initMobileMenu();
+            initAiChatbot();
+        });
+    </script>
+</body>
+</html>
